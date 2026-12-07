@@ -451,7 +451,7 @@
   ].forEach(function (t) { el("p", { text: t }, me); });
   var gr = document.getElementById("grenzen");
   [
-    "Luftlinie ist kürzer als der echte Fußweg. Wer an einer breiten Straße, an Bahngleisen oder am Wasser wohnt, läuft oft weiter. Die Zahlen sind deshalb eher zu niedrig als zu hoch.",
+    "Luftlinie ist kürzer als der echte Fußweg. Wer an einer breiten Straße, an Bahngleisen oder am Wasser wohnt, läuft oft weiter. Für sich genommen macht das die Lücke eher kleiner, als sie ist.",
     "Ein Block wird durch einen Punkt vertreten. Bei großen Blöcken kann ein Teil der Bewohner näher oder weiter weg wohnen.",
     "Die Hitzebewertung stammt von 2022, die Einwohnerzahlen aus der Einwohnerdichte 2025, die Brunnen und Kühlen Räume vom Abrufdatum. Spätere Änderungen sind nicht enthalten.",
     "Trinkbrunnen laufen von Mai bis Oktober. Ob ein Brunnen gerade defekt ist, weiß nur der aktuelle Datensatz.",
