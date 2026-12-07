@@ -1,0 +1,168 @@
+/* Wasser in Reichweite? Farben nach validierter Palette (Kontrast und Farbsehschwäche geprüft). */
+:root {
+  color-scheme: light;
+  --flaeche: #ffffff;
+  --seite: #f9f9f9;
+  --text: #191919;
+  --text-2: #595959;
+  --raster: #e7e7e7;
+  --achse: #c2c2c2;
+  --rand: rgba(11, 11, 11, 0.12);
+  --serie-1: #257de0;
+  --link: #1757ac;
+  --null: #efefef;
+  --k1: #84b9f3; --k2: #519ced; --k3: #2370cd; --k4: #1757ac; --k5: #0e3d7e;
+  --brunnen: #191919;
+  --kuehl: #e76624;
+  --vorschlag: #ec4647;
+  --fokus: #0e3d7e;
+  --schrift: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --flaeche: #191919;
+    --seite: #0b0b0b;
+    --text: #efefef;
+    --text-2: #a8a8a8;
+    --raster: #303030;
+    --achse: #474747;
+    --rand: rgba(255, 255, 255, 0.12);
+    --serie-1: #338ced;
+    --link: #84b9f3;
+    --null: #383838;
+    --k1: #1757ac; --k2: #2370cd; --k3: #338ced; --k4: #6aabf1; --k5: #b6d5f8;
+    --brunnen: #efefef;
+    --kuehl: #e76624;
+    --vorschlag: #eb6263;
+    --fokus: #b6d5f8;
+  }
+}
+
+* { box-sizing: border-box; }
+html { font-family: var(--schrift); color: var(--text); background: var(--seite); line-height: 1.55; }
+body { margin: 0; font-size: 1.0625rem; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--fokus); outline-offset: 2px;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--flaeche); padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; top: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.kopf { background: var(--flaeche); border-bottom: 1px solid var(--rand); padding: 40px 0 28px; }
+.dachzeile { margin: 0; color: var(--text-2); font-size: 0.95rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 6px 0 10px; letter-spacing: -0.01em; }
+.unterzeile { font-size: 1.2rem; max-width: 46em; margin: 0 0 10px; }
+.stand { color: var(--text-2); font-size: 0.9rem; margin: 0; }
+h2 { font-size: 1.6rem; margin: 0 0 10px; line-height: 1.2; }
+h3 { font-size: 1.15rem; margin: 22px 0 8px; }
+.abschnitt { background: var(--flaeche); border: 1px solid var(--rand); border-radius: 12px; padding: 24px; margin: 24px 0; }
+.abschnitt > p { max-width: 50em; }
+@media (max-width: 480px) { .abschnitt { padding: 16px 14px; } .wrap { padding: 0 12px; } .auswahl { width: 100%; } }
+.lesehilfe { color: var(--text-2); font-size: 0.95rem; max-width: 50em; }
+.quelle { color: var(--text-2); font-size: 0.85rem; margin: 8px 0 0; }
+.hinweis { background: var(--flaeche); padding: 12px; border-left: 4px solid var(--serie-1); }
+
+.held { margin: 0 0 18px; }
+.held-wert { font-size: clamp(3rem, 9vw, 4.5rem); font-weight: 650; line-height: 1; margin: 0; }
+.held-text { font-size: 1.2rem; margin: 8px 0 0; max-width: 40em; }
+.kacheln { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 12px; }
+.kachel { border: 1px solid var(--rand); border-radius: 10px; padding: 14px; }
+.kachel-label { margin: 0; color: var(--text-2); font-size: 0.92rem; }
+.kachel-wert { margin: 4px 0 0; font-size: 1.75rem; font-weight: 650; }
+.kachel-zusatz { margin: 2px 0 0; font-size: 0.85rem; color: var(--text-2); }
+
+.steuerung { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; margin: 12px 0 14px; }
+.auswahl { display: flex; flex-direction: column; font-size: 0.9rem; color: var(--text-2); gap: 4px; }
+.auswahl select { font: inherit; font-size: 1rem; color: var(--text); background: var(--flaeche); border: 1px solid var(--achse); border-radius: 8px; padding: 8px 10px; min-width: min(260px, 100%); max-width: 100%; min-height: 44px; }
+.schalter { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; cursor: pointer; }
+.schalter input { width: 20px; height: 20px; }
+.knopf { font: inherit; font-size: 0.95rem; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--achse); background: var(--flaeche); color: var(--text); cursor: pointer; }
+.knopf:disabled { color: var(--text-2); cursor: not-allowed; }
+.sym { display: inline-block; width: 12px; height: 12px; }
+.sym-brunnen { border-radius: 50%; background: var(--brunnen); box-shadow: 0 0 0 2px var(--flaeche), 0 0 0 3px var(--achse); }
+.sym-kuehl { background: var(--kuehl); box-shadow: 0 0 0 2px var(--flaeche), 0 0 0 3px var(--achse); }
+.sym-vorschlag { background: var(--vorschlag); transform: rotate(45deg) scale(0.85); box-shadow: 0 0 0 2px var(--flaeche), 0 0 0 3px var(--achse); }
+
+.karte-raster { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+@media (max-width: 860px) { .karte-raster { grid-template-columns: 1fr; } }
+.karte-box { margin: 0; }
+.karte svg { width: 100%; height: auto; display: block; touch-action: manipulation; }
+.karte .plr { stroke: var(--flaeche); stroke-width: 1; vector-effect: non-scaling-stroke; cursor: pointer; }
+.karte .plr:hover, .karte .plr.aktiv { stroke: var(--text); stroke-width: 2.5; }
+.karte .bez { fill: none; stroke: var(--text-2); stroke-width: 1.4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.karte .umriss { fill: none; stroke: var(--text-2); stroke-width: 1.6; vector-effect: non-scaling-stroke; pointer-events: none; }
+.karte .bez-label { font-size: 64px; fill: var(--text); paint-order: stroke; stroke: var(--flaeche); stroke-width: 14px; pointer-events: none; font-weight: 600; }
+.karte .m-brunnen { fill: var(--brunnen); stroke: var(--flaeche); }
+.karte .m-brunnen.aus { fill: var(--flaeche); stroke: var(--brunnen); }
+.karte .m-kuehl { fill: var(--kuehl); stroke: var(--flaeche); }
+.karte .m-vorschlag { fill: var(--vorschlag); stroke: var(--flaeche); }
+.karte .m-label { font-size: 60px; font-weight: 700; fill: var(--text); paint-order: stroke; stroke: var(--flaeche); stroke-width: 12px; pointer-events: none; }
+.karte .marker { cursor: pointer; }
+.karte .c0 { fill: var(--null); } .karte .c1 { fill: var(--k1); } .karte .c2 { fill: var(--k2); }
+.karte .c3 { fill: var(--k3); } .karte .c4 { fill: var(--k4); } .karte .c5 { fill: var(--k5); }
+.top10 ol { padding-left: 1.4em; margin: 6px 0 0; }
+.top10 li { margin: 4px 0; }
+.top10 .linkknopf { vertical-align: top; text-align: start; max-width: 100%; }
+.linkknopf { text-align: left; font: inherit; color: var(--link); background: none; border: 0; padding: 4px 0; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; min-height: 32px; }
+
+.legende { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 0.88rem; margin-top: 10px; }
+.legende .klassen { display: flex; flex-wrap: wrap; gap: 6px 2px; align-items: stretch; }
+.legende .klasse { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 84px; }
+.legende .feld { width: 100%; height: 12px; border-radius: 2px; }
+.legende .feld.null { outline: 1px solid var(--achse); outline-offset: -1px; }
+.legende .wert { color: var(--text-2); font-variant-numeric: tabular-nums; }
+
+.details { border: 1px solid var(--rand); border-radius: 10px; padding: 16px; position: sticky; top: 12px; }
+.details h3 { margin-top: 0; }
+.details dl { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; margin: 10px 0 0; font-size: 0.95rem; }
+.details dt { color: var(--text-2); }
+.details dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.tooltip { position: fixed; z-index: 20; pointer-events: none; max-width: 280px; background: var(--flaeche); color: var(--text); border: 1px solid var(--rand); border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15); }
+.tooltip strong { display: block; margin-bottom: 2px; }
+
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart text { font-family: var(--schrift); fill: var(--text); }
+.chart .achse-text { fill: var(--text-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+.chart .raster { stroke: var(--raster); stroke-width: 1; }
+.chart .basis { stroke: var(--achse); stroke-width: 1; }
+.chart .balken { fill: var(--serie-1); }
+.chart .zeile:hover .balken, .chart .zeile:focus .balken { fill: var(--k4); }
+.chart .zeile:focus { outline: none; }
+.chart .zeile:focus .zeilen-rahmen { stroke: var(--fokus); stroke-width: 2; }
+.chart svg.fokusbar:focus { outline: none; }
+.chart svg.fokusbar:focus-visible { outline: 3px solid var(--fokus); outline-offset: 4px; border-radius: 4px; }
+.chart .zeilen-rahmen { fill: transparent; stroke: none; }
+.chart .linie { fill: none; stroke: var(--serie-1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .flaeche { fill: var(--serie-1); opacity: 0.1; }
+.chart .punkt { fill: var(--serie-1); stroke: var(--flaeche); stroke-width: 2; }
+.chart .fadenkreuz { stroke: var(--achse); stroke-width: 1; }
+
+.tabelle summary { cursor: pointer; padding: 8px 0; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.scroll { overflow-x: auto; position: relative; }
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+caption { text-align: left; color: var(--text-2); padding: 4px 0 8px; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--raster); text-align: left; vertical-align: top; }
+td.zahl, th.zahl { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+thead th { border-bottom: 1px solid var(--achse); font-weight: 600; }
+th button { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+th button::after { content: " ↕"; color: var(--text-2); }
+th[aria-sort="ascending"] button::after { content: " ↑"; }
+th[aria-sort="descending"] button::after { content: " ↓"; }
+.methode p, .methode li { max-width: 52em; }
+.downloads li { margin: 4px 0; }
+#quellen li { overflow-wrap: anywhere; margin: 4px 0; }
+.fuss { padding: 24px 0 48px; color: var(--text-2); font-size: 0.9rem; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+@media (forced-colors: active) {
+  .karte .plr { stroke: CanvasText; }
+  .legende .feld { forced-color-adjust: none; }
+}
+@media print {
+  .steuerung, .skip, .tooltip { display: none; }
+  .abschnitt { break-inside: avoid; border: 0; }
+}

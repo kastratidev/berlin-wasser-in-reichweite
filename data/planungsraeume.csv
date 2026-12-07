@@ -1,0 +1,543 @@
+id,name,bzr,bezirk,einwohner,ab65,anteil_hitze,ab65_hitze,luecke65,lueckeu6,luecke65_kuehl,brunnen,kuehlraeume
+01100101,Stülerstraße,Tiergarten Süd,Mitte,3469,700,0.8268,571,571,115,518,0,0
+01100102,Großer Tiergarten,Tiergarten Süd,Mitte,2082,291,0.7949,217,49,3,49,1,0
+01100103,Lützowstraße,Tiergarten Süd,Mitte,5832,1106,0.8649,892,892,223,0,0,0
+01100104,Körnerstraße,Tiergarten Süd,Mitte,4966,477,0.9011,419,185,137,0,0,0
+01100205,Wilhelmstraße,Regierungsviertel,Mitte,2950,493,0.8797,411,0,0,0,1,0
+01100206,Unter den Linden,Regierungsviertel,Mitte,1901,261,1.0,261,125,46,25,1,0
+01100207,Leipziger Straße,Regierungsviertel,Mitte,8907,1632,0.803,1281,3,0,0,3,2
+01100308,Charitéviertel,Alexanderplatz,Mitte,7363,767,0.9631,703,412,232,331,1,0
+01100309,Oranienburger Straße,Alexanderplatz,Mitte,12611,1248,0.9542,1202,1202,561,0,0,1
+01100310,Alexanderplatzviertel,Alexanderplatz,Mitte,10157,1479,0.9036,1347,917,282,0,2,0
+01100311,Karl-Marx-Allee,Alexanderplatz,Mitte,9935,2213,0.3328,391,391,116,12,0,0
+01100312,Heine-Viertel West,Alexanderplatz,Mitte,10693,1838,0.6538,997,320,176,0,0,1
+01100313,Heine-Viertel Ost,Alexanderplatz,Mitte,11650,1767,0.3684,433,338,147,41,0,0
+01100414,Nordbahnhof,Brunnenstraße Süd,Mitte,5566,254,1.0,254,254,416,232,0,0
+01100415,Invalidenstraße,Brunnenstraße Süd,Mitte,13460,1012,0.7393,744,744,492,0,0,1
+01100416,Arkonaplatz,Brunnenstraße Süd,Mitte,13760,1096,0.8893,907,683,477,0,0,0
+01200517,Huttenkiez,Moabit West,Mitte,3979,372,0.9977,372,338,149,28,0,0
+01200518,Beusselkiez,Moabit West,Mitte,7155,686,1.0,686,686,365,0,0,1
+01200519,Emdener Straße,Moabit West,Mitte,9525,1174,0.8397,1002,0,0,0,1,0
+01200520,Bremer Straße,Moabit West,Mitte,9696,1339,0.822,1066,0,0,0,1,0
+01200521,Zwinglistraße,Moabit West,Mitte,5176,658,1.0,658,242,71,0,0,0
+01200522,Elberfelder Straße,Moabit West,Mitte,11548,2309,0.8846,1937,0,0,0,3,1
+01200623,Stephankiez,Moabit Ost,Mitte,11016,1115,0.7909,841,702,360,281,0,0
+01200624,Heidestraße,Moabit Ost,Mitte,7481,322,0.607,201,201,412,201,0,0
+01200625,Lübecker Straße,Moabit Ost,Mitte,6724,1043,0.633,529,0,0,0,1,0
+01200626,Thomasiusstraße,Moabit Ost,Mitte,5970,1068,0.2945,274,3,0,0,0,1
+01200627,Zillesiedlung,Moabit Ost,Mitte,3326,537,0.2363,141,141,50,0,0,0
+01200628,Lüneburger Straße,Moabit Ost,Mitte,3317,511,0.5089,225,225,99,13,0,0
+01200629,Hansaviertel,Moabit Ost,Mitte,5988,1227,0.3948,498,103,0,31,0,0
+01300730,Drontheimer Straße,Osloer Straße,Mitte,8051,834,0.8692,743,83,40,215,1,0
+01300731,Koloniestraße,Osloer Straße,Mitte,8936,1032,0.3526,292,140,46,0,2,0
+01300732,Soldiner Straße,Osloer Straße,Mitte,9985,1081,0.3019,265,34,12,0,0,0
+01300733,Gesundbrunnen,Osloer Straße,Mitte,11567,1327,0.5695,616,0,0,0,2,1
+01300834,Brunnenstraße,Brunnenstraße Nord,Mitte,14258,1875,0.2557,495,43,12,0,1,0
+01300835,Humboldthain Süd,Brunnenstraße Nord,Mitte,10751,1773,0.2744,199,100,55,9,0,0
+01300836,Humboldthain Nordwest,Brunnenstraße Nord,Mitte,15143,1544,0.5838,852,270,131,604,1,0
+01400937,Afrikanische Straße,Parkviertel,Mitte,11107,1833,0.2866,469,469,126,0,0,0
+01400938,Kameruner Straße,Parkviertel,Mitte,9702,1346,0.6473,682,400,115,0,0,0
+01400939,Glasgower Straße,Parkviertel,Mitte,6127,790,0.8662,677,677,261,0,0,1
+01400940,Schillerpark,Parkviertel,Mitte,7290,1597,0.0513,124,103,12,0,0,0
+01400941,Londoner Straße,Parkviertel,Mitte,3832,1115,0.1688,107,107,35,0,0,0
+01400942,Westliche Müllerstraße,Parkviertel,Mitte,8527,933,0.5969,470,0,0,0,1,1
+01401043,Antonstraße,Wedding Zentrum,Mitte,7607,1057,0.6386,621,0,0,577,1,0
+01401044,Uferstraße,Wedding Zentrum,Mitte,10256,1033,0.7682,712,15,3,530,0,0
+01401045,Schwedenstraße,Wedding Zentrum,Mitte,5466,490,0.4049,153,0,0,0,1,0
+01401046,Nordufer,Wedding Zentrum,Mitte,8870,884,0.9804,862,0,0,173,1,0
+01401047,Sparrplatz,Wedding Zentrum,Mitte,8086,612,0.6353,397,0,0,187,2,0
+01401048,Leopoldplatz,Wedding Zentrum,Mitte,9575,983,0.7939,782,0,0,0,2,0
+01401049,Schulstraße,Wedding Zentrum,Mitte,6540,1313,0.2875,195,0,0,195,1,0
+02100101,Askanischer Platz,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,7741,819,0.4462,429,113,82,0,0,2
+02100102,Mehringplatz,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,8669,1146,0.4021,454,0,0,0,2,0
+02100103,Am Berlin Museum,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,5400,711,0.4357,260,40,30,0,0,0
+02100104,Moritzplatz,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,5522,710,0.5,400,97,22,0,1,0
+02100105,Prinzenstraße,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,9094,1338,0.1897,199,0,0,0,0,1
+02100106,Wassertorplatz,Südliche  Friedrichstadt,Friedrichshain-Kreuzberg,4786,732,0.4979,441,0,0,0,2,1
+02200207,Gleisdreieck,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,2662,416,0.3708,204,0,0,186,3,0
+02200208,Rathaus Yorckstraße,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,5562,786,0.9563,750,141,58,357,0,0
+02200209,Viktoriapark,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,10912,1440,0.9749,1380,1380,516,901,0,0
+02200210,Urbanstraße,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,12259,1614,0.9403,1473,446,111,0,0,0
+02200211,Chamissokiez,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,14498,2176,0.9717,2097,176,65,0,1,1
+02200212,Graefekiez Süd,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,8217,1040,0.6342,727,0,0,0,1,0
+02200213,Graefekiez Nord,Tempelhofer Vorstadt,Friedrichshain-Kreuzberg,9833,1327,0.9659,1289,0,0,0,2,0
+02300314,Oranienplatz,Nördliche Luisenstadt,Friedrichshain-Kreuzberg,7046,998,0.9862,995,308,65,0,1,1
+02300315,Lausitzer Platz,Nördliche Luisenstadt,Friedrichshain-Kreuzberg,8113,1110,0.8313,962,0,0,0,3,0
+02300316,Köpenicker Straße,Nördliche Luisenstadt,Friedrichshain-Kreuzberg,4184,618,0.5985,314,189,72,102,0,0
+02300417,Reichenberger Straße West,Südliche Luisenstadt,Friedrichshain-Kreuzberg,8302,982,0.8119,776,0,0,0,0,0
+02300418,Reichenberger Straße Ost,Südliche Luisenstadt,Friedrichshain-Kreuzberg,7571,868,0.8267,702,0,0,0,1,0
+02300419,Wrangelkiez,Südliche Luisenstadt,Friedrichshain-Kreuzberg,10289,1127,0.9242,1010,780,290,0,0,1
+02400520,Barnimkiez,Karl-Marx-Allee Nord,Friedrichshain-Kreuzberg,5949,1588,0.2268,362,362,91,362,2,0
+02400521,Friedenstraße,Karl-Marx-Allee Nord,Friedrichshain-Kreuzberg,8776,1216,0.6887,633,140,183,633,2,0
+02400522,Richard-Sorge-Viertel,Karl-Marx-Allee Nord,Friedrichshain-Kreuzberg,11638,1357,0.6716,565,240,154,565,1,0
+02400623,Andreasviertel,Karl-Marx-Allee Süd,Friedrichshain-Kreuzberg,14345,2406,0.2913,427,0,0,427,1,0
+02400624,Weberwiese,Karl-Marx-Allee Süd,Friedrichshain-Kreuzberg,12126,1244,0.6833,603,0,0,603,3,0
+02400625,Wriezener Bahnhof,Karl-Marx-Allee Süd,Friedrichshain-Kreuzberg,1299,48,1.0,48,12,30,45,0,0
+02500726,Hausburgviertel,Frankfurter Allee Nord,Friedrichshain-Kreuzberg,9193,568,0.9009,482,482,407,482,0,0
+02500727,Forckenbeckplatz,Frankfurter Allee Nord,Friedrichshain-Kreuzberg,6470,552,0.9624,406,0,0,406,1,0
+02500728,Samariterviertel,Frankfurter Allee Nord,Friedrichshain-Kreuzberg,10103,478,1.0,478,0,0,0,2,0
+02500729,Pettenkofer Straße,Frankfurter Allee Nord,Friedrichshain-Kreuzberg,5430,379,0.8026,234,0,0,0,1,1
+02500830,Niederbarnimstraße,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,3966,281,1.0,281,177,145,281,0,0
+02500831,Wismarplatz,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,7826,468,0.861,377,151,161,0,0,0
+02500832,Traveplatz,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,9594,415,0.9181,367,193,350,38,0,0
+02500833,Boxhagener Platz,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,9998,421,1.0,421,290,269,421,0,0
+02500834,Revaler Straße,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,11310,570,0.9336,546,394,258,546,0,0
+02500835,Stralauer Kiez,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,8939,596,0.7767,371,240,220,204,1,0
+02500836,Stralauer Halbinsel,Frankfurter Allee Süd FK,Friedrichshain-Kreuzberg,5154,623,0.7901,539,489,270,539,1,0
+03100101,Bucher Forst,Buch,Pankow,4756,820,0.0013,0,0,0,0,0,0
+03100102,Klinikum Buch,Buch,Pankow,3546,826,0.0011,0,0,0,0,0,0
+03100103,Karower Chaussee,Buch,Pankow,9532,2292,0.0123,62,62,3,0,0,1
+03200204,Blankenfelde,Blankenfelde/Niederschönhausen,Pankow,2106,600,0.0313,21,21,6,21,0,0
+03200205,Uhlandstraße,Blankenfelde/Niederschönhausen,Pankow,9072,1813,0.0442,153,153,6,153,0,0
+03200206,Pastor-Niemöller-Platz,Blankenfelde/Niederschönhausen,Pankow,6833,1083,0.2106,183,183,81,183,0,0
+03200207,Herthaplatz,Blankenfelde/Niederschönhausen,Pankow,11978,2089,0.3145,577,577,201,577,0,0
+03200308,Nisbléstraße,Buchholz,Pankow,5252,1053,0.1306,120,120,30,120,0,0
+03200309,Eddastraße,Buchholz,Pankow,5551,1136,0.1625,210,210,16,210,0,0
+03200310,Krugpfuhl,Buchholz,Pankow,8165,1635,0.2961,327,327,163,327,0,0
+03300411,Karow Nord,Karow,Pankow,11704,1945,0.2427,486,180,47,486,1,0
+03300412,Karow Bahnhof,Karow,Pankow,5275,1471,0.0518,85,85,18,85,0,0
+03300413,Karow Ost,Karow,Pankow,3170,749,0.1066,93,84,6,93,0,0
+03300514,Blankenburg,Blankenburg/Heinersdorf/Märchenland,Pankow,6759,1797,0.0919,231,231,12,231,0,0
+03300515,Blankenburger Süden,Blankenburg/Heinersdorf/Märchenland,Pankow,41,13,0.0,0,0,0,0,0,0
+03300516,Heinersdorf,Blankenburg/Heinersdorf/Märchenland,Pankow,10271,1901,0.3002,356,356,266,66,0,1
+03300517,Märchenland,Blankenburg/Heinersdorf/Märchenland,Pankow,1050,356,0.0057,0,0,0,0,0,0
+03400618,Rosenthal,Schönholz/Wilhelmsruh/Rosenthal,Pankow,4740,833,0.1139,62,62,30,62,0,0
+03400619,Wilhelmsruh,Schönholz/Wilhelmsruh/Rosenthal,Pankow,10696,2456,0.1441,251,251,76,251,0,0
+03400620,Schönholz,Schönholz/Wilhelmsruh/Rosenthal,Pankow,3590,877,0.1471,170,36,24,36,1,0
+03400721,Florakiez,Pankow Zentrum,Pankow,11897,1303,0.6058,833,398,242,0,0,1
+03400722,Parkstraße,Pankow Zentrum,Pankow,3823,841,0.3882,230,227,76,0,0,0
+03400723,Garbátyplatz,Pankow Zentrum,Pankow,7584,878,0.4905,282,224,231,191,1,0
+03400724,Wolfshagener Straße,Pankow Zentrum,Pankow,8474,1516,0.311,353,353,200,43,0,0
+03400725,Schlosspark,Pankow Zentrum,Pankow,7717,1867,0.014,15,15,3,15,0,0
+03400826,Tiroler Viertel,Pankow Süd,Pankow,7217,1201,0.4065,339,21,15,200,1,0
+03400827,Trelleborger Viertel,Pankow Süd,Pankow,9629,1357,0.4957,571,61,15,571,0,0
+03400828,Spiekermann Straße,Pankow Süd,Pankow,4898,813,0.4238,161,42,9,161,0,0
+03400829,Arnold-Zweig-Straße,Pankow Süd,Pankow,6188,1167,0.291,235,235,102,235,0,0
+03400830,Kissingenviertel,Pankow Süd,Pankow,9227,1505,0.288,420,316,99,341,0,0
+03400831,Pankower Tor,Pankow Süd,Pankow,0,0,0.0,0,0,0,0,0,0
+03500932,Bühringstraße,Weißensee,Pankow,6774,1123,0.2448,226,226,175,226,0,0
+03500933,Weißer See,Weißensee,Pankow,7843,1435,0.082,100,0,0,0,1,0
+03500934,Weißenseer Spitze,Weißensee,Pankow,10537,1054,0.5806,533,337,215,470,0,0
+03500935,Behaimstraße,Weißensee,Pankow,6870,637,0.7258,444,56,63,0,1,0
+03500936,Komponistenviertel Weißensee,Weißensee,Pankow,10138,1245,0.5582,523,0,0,0,1,1
+03501037,Rathaus Weißensee,Weißensee Ost,Pankow,8492,1827,0.1962,201,201,77,0,0,1
+03501038,Hansastraße,Weißensee Ost,Pankow,7643,1783,0.056,52,52,27,28,0,0
+03601139,Norweger Viertel,Prenzlauer Berg Nordwest,Pankow,4059,415,0.7162,165,165,167,165,0,0
+03601140,Malmöer Straße,Prenzlauer Berg Nordwest,Pankow,5968,386,1.0,386,264,221,226,0,0
+03601141,Arnimplatz,Prenzlauer Berg Nordwest,Pankow,7074,515,1.0,515,22,25,515,0,0
+03601142,Falkplatz,Prenzlauer Berg Nordwest,Pankow,10878,664,0.9846,664,125,60,664,3,0
+03601243,Rodenbergstraße,Prenzlauer Berg Nord,Pankow,6958,675,0.9207,585,0,0,512,1,0
+03601244,Humannplatz,Prenzlauer Berg Nord,Pankow,7611,852,0.638,423,0,0,38,0,0
+03601245,Ostseestraße,Prenzlauer Berg Nord,Pankow,13562,1793,0.5106,731,23,0,0,2,0
+03601346,Gethsemanekirche,Helmholtzplatz,Pankow,5892,356,0.9442,331,65,30,106,0,0
+03601347,Helmholtzplatz,Helmholtzplatz,Pankow,9527,532,0.9732,489,77,76,0,0,0
+03601348,Senefelderstraße,Helmholtzplatz,Pankow,7414,421,1.0,421,0,0,0,1,0
+03601449,Michelangelostraße,Prenzlauer Berg Ost,Pankow,9954,3381,0.0338,107,0,0,0,1,0
+03601450,Volkspark Prenzlauer Berg,Prenzlauer Berg Ost,Pankow,5411,728,0.1026,19,19,62,19,0,0
+03601451,Anton-Saefkow-Park,Prenzlauer Berg Ost,Pankow,6455,621,0.6369,378,378,205,178,0,0
+03601452,Velodrom,Prenzlauer Berg Ost,Pankow,4774,516,0.4041,215,215,114,215,0,0
+03601453,Alter Schlachthof,Prenzlauer Berg Ost,Pankow,3440,257,0.9047,170,85,73,157,0,0
+03701554,Teutoburger Platz,Prenzlauer Berg Südwest,Pankow,11297,711,0.9079,636,614,497,21,0,1
+03701555,Sredzkistraße,Prenzlauer Berg Südwest,Pankow,7248,612,0.8638,511,0,0,12,2,0
+03701556,Kollwitzplatz,Prenzlauer Berg Südwest,Pankow,8590,706,0.7424,452,201,259,0,0,0
+03701657,Thälmannpark,Prenzlauer Berg Süd,Pankow,3353,673,0.0364,3,0,0,0,1,1
+03701658,Christburger Straße,Prenzlauer Berg Süd,Pankow,8316,600,1.0,600,0,0,0,1,0
+03701659,Immanuelkirchstraße,Prenzlauer Berg Süd,Pankow,9548,864,0.876,643,183,45,363,0,0
+03701660,Bötzowstraße,Prenzlauer Berg Süd,Pankow,12527,1113,0.9116,945,286,202,820,0,0
+04100101,Jungfernheide/Plötzensee,Charlottenburg Nord,Charlottenburg-Wilmersdorf,11838,2417,0.0272,21,21,6,6,1,0
+04100102,Paul-Hertz-Siedlung,Charlottenburg Nord,Charlottenburg-Wilmersdorf,7798,1636,0.0,0,0,0,0,0,0
+04200203,Olympiagelände,Heerstraße,Charlottenburg-Wilmersdorf,1419,410,0.0,0,0,0,0,3,0
+04200204,Angerburger Allee,Heerstraße,Charlottenburg-Wilmersdorf,3567,1049,0.037,122,122,0,122,0,0
+04200205,Flatowallee,Heerstraße,Charlottenburg-Wilmersdorf,2527,741,0.0,0,0,0,0,0,0
+04200206,Kranzallee,Heerstraße,Charlottenburg-Wilmersdorf,2839,767,0.0,0,0,0,0,0,0
+04200207,Eichkamp,Heerstraße,Charlottenburg-Wilmersdorf,3027,712,0.0,0,0,0,0,2,0
+04200308,Branitzer Platz,Westend,Charlottenburg-Wilmersdorf,6113,1738,0.2056,241,120,19,241,1,0
+04200309,Neu Westend,Westend,Charlottenburg-Wilmersdorf,7114,1903,0.0,0,0,0,0,0,0
+04200310,Fürstenplatz,Westend,Charlottenburg-Wilmersdorf,7499,2223,0.4183,908,450,64,908,1,0
+04200311,Königin-Elisabeth-Straße,Westend,Charlottenburg-Wilmersdorf,7312,1599,0.7533,1184,822,159,1184,0,0
+04300412,Schlossgarten,Schloss Charlottenburg,Charlottenburg-Wilmersdorf,4533,880,0.3955,131,131,183,131,0,0
+04300413,Klausenerplatz,Schloss Charlottenburg,Charlottenburg-Wilmersdorf,9880,1919,0.7076,1320,561,125,1320,0,0
+04300414,Schloßstraße,Schloss Charlottenburg,Charlottenburg-Wilmersdorf,10576,2264,0.9609,2165,0,0,2165,2,0
+04300415,Lietzensee,Schloss Charlottenburg,Charlottenburg-Wilmersdorf,6343,1789,0.6566,1107,0,0,1107,2,0
+04300416,Amtsgerichtsplatz,Schloss Charlottenburg,Charlottenburg-Wilmersdorf,11822,2403,0.954,2306,435,67,2306,1,0
+04300517,Tegeler Weg,Mierendorffplatz,Charlottenburg-Wilmersdorf,9400,1699,0.7255,1133,115,38,1133,1,0
+04300518,Kaiserin-Augusta-Allee,Mierendorffplatz,Charlottenburg-Wilmersdorf,6712,966,0.8896,902,253,83,902,0,0
+04300619,Alt-Lietzow,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,9196,2017,0.5309,1035,841,167,1035,0,0
+04300620,Spreestadt,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,4069,422,0.595,145,130,156,124,0,0
+04300621,Richard-Wagner-Straße,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,10887,2304,0.9036,2044,655,102,2044,0,0
+04300622,Ernst-Reuter-Platz,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,5258,952,0.8016,724,560,202,724,0,0
+04300623,Karl-August-Platz,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,12305,2226,0.9427,2085,156,35,2085,3,0
+04300624,Savignyplatz,Otto-Suhr-Allee/Kantstraße,Charlottenburg-Wilmersdorf,9228,2063,1.0,2063,1848,366,2063,0,0
+04400725,Güterbahnhof Grunewald,Grunewald,Charlottenburg-Wilmersdorf,58,18,0.0,0,0,0,0,0,0
+04400726,Bismarckallee,Grunewald,Charlottenburg-Wilmersdorf,5432,1513,0.0254,42,42,3,42,0,0
+04400727,Flinsberger Platz,Grunewald,Charlottenburg-Wilmersdorf,8251,2108,0.2288,491,491,56,491,0,0
+04400728,Hagenplatz,Grunewald,Charlottenburg-Wilmersdorf,3189,917,0.0,0,0,0,0,0,0
+04400729,Hundekehle,Grunewald,Charlottenburg-Wilmersdorf,2822,880,0.0255,13,13,3,13,0,0
+04400830,Forckenbeckstraße,Schmargendorf,Charlottenburg-Wilmersdorf,8375,1975,0.2259,240,240,181,212,0,0
+04400831,Messelpark,Schmargendorf,Charlottenburg-Wilmersdorf,1522,492,0.0355,15,15,9,15,0,0
+04400832,Breite Straße,Schmargendorf,Charlottenburg-Wilmersdorf,6972,2145,0.2834,591,591,61,395,0,0
+04400833,Schlangenbader Straße,Schmargendorf,Charlottenburg-Wilmersdorf,3895,1349,0.0046,0,0,0,0,0,0
+04400834,Binger Straße,Schmargendorf,Charlottenburg-Wilmersdorf,3350,958,0.4436,388,0,0,0,1,1
+04400835,Rüdesheimer Platz,Schmargendorf,Charlottenburg-Wilmersdorf,10098,2762,0.5316,1334,976,186,0,0,0
+04500936,Droysenstraße,Halensee,Charlottenburg-Wilmersdorf,5538,1362,0.9854,1284,0,0,1284,0,0
+04500937,Halensee,Halensee,Charlottenburg-Wilmersdorf,7719,1979,0.7703,1530,1530,229,1530,0,0
+04500938,Hochmeisterplatz,Halensee,Charlottenburg-Wilmersdorf,8341,1902,0.7933,1405,1232,270,1405,0,0
+04500939,Eisenzahnstraße,Halensee,Charlottenburg-Wilmersdorf,6778,1356,0.6713,928,398,103,928,0,0
+04501040,Hindemithplatz,Lietzenburger Straße,Charlottenburg-Wilmersdorf,5899,1415,0.971,1380,0,0,1380,1,0
+04501041,George-Grosz-Platz,Lietzenburger Straße,Charlottenburg-Wilmersdorf,5344,1407,1.0,1407,151,9,1407,1,0
+04501042,Breitscheidplatz,Lietzenburger Straße,Charlottenburg-Wilmersdorf,3591,766,1.0,766,28,3,766,2,0
+04501043,Preußenpark,Lietzenburger Straße,Charlottenburg-Wilmersdorf,10846,2672,0.5314,1431,147,52,1431,2,0
+04501044,Ludwigkirchplatz,Lietzenburger Straße,Charlottenburg-Wilmersdorf,5334,1442,0.7345,1161,0,0,1161,1,0
+04501045,Schaperstraße,Lietzenburger Straße,Charlottenburg-Wilmersdorf,9340,2303,0.8223,1882,231,26,1743,0,0
+04501146,Barstraße,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,4739,892,0.4999,330,108,49,330,0,0
+04501147,Leon-Jessel-Platz,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,5451,1043,1.0,1043,0,0,1043,1,0
+04501148,Brabanter Platz,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,4605,881,0.5633,455,63,21,120,1,0
+04501149,Nikolsburger Platz,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,10023,2370,0.8153,1958,666,117,1958,0,0
+04501150,Wilhelmsaue,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,3010,901,0.6126,422,84,0,422,1,0
+04501151,Hildegardstraße,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,7370,1564,0.7016,1159,307,60,960,0,0
+04501152,Prager Platz,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,6946,1803,0.895,1599,545,74,1164,1,0
+04501153,Babelsberger Straße,Volkspark Wilmersdorf,Charlottenburg-Wilmersdorf,7525,1438,0.695,930,930,245,930,0,0
+05100101,Hakenfelde Nord,Hakenfelde,Spandau,4508,1126,0.1344,93,93,60,15,0,2
+05100102,Am Forstacker,Hakenfelde,Spandau,4363,1273,0.0,0,0,0,0,0,0
+05100103,Mertensstraße,Hakenfelde,Spandau,6516,914,0.417,140,140,332,0,0,1
+05100104,Maselake,Hakenfelde,Spandau,7222,1199,0.5413,483,0,0,0,1,0
+05100105,Amorbacher Weg,Hakenfelde,Spandau,7734,2093,0.1686,237,54,16,0,1,0
+05100206,Griesingerstraße,Falkenhagener Feld,Spandau,3632,956,0.0,0,0,0,0,0,1
+05100207,An der Tränke,Falkenhagener Feld,Spandau,2330,556,0.1794,136,136,10,136,0,0
+05100208,Im Spektefeld,Falkenhagener Feld,Spandau,11101,2383,0.0035,9,9,0,0,0,2
+05100209,Westerwaldstraße,Falkenhagener Feld,Spandau,11909,2432,0.0202,53,16,0,0,1,1
+05100210,Germersheimer Platz,Falkenhagener Feld,Spandau,7870,1391,0.0,0,0,0,0,0,0
+05100211,An der Kappe,Falkenhagener Feld,Spandau,6280,1617,0.0,0,0,0,0,0,0
+05100312,Eckschanze,Spandau Mitte,Spandau,4065,704,0.4216,256,175,33,0,0,0
+05100313,Eiswerder,Spandau Mitte,Spandau,7595,1676,0.5331,868,66,23,6,2,0
+05100314,Kurstraße,Spandau Mitte,Spandau,7481,911,0.7964,725,0,0,0,2,2
+05100315,Ackerstraße,Spandau Mitte,Spandau,7391,1053,0.5978,594,138,38,0,0,0
+05100316,Carl-Schurz-Straße,Spandau Mitte,Spandau,10543,1821,0.3849,689,278,78,139,2,1
+05100317,Freiheit,Spandau Mitte,Spandau,4856,626,0.9693,592,193,298,193,2,0
+05200418,Isenburger Weg,Brunsbütteler Damm,Spandau,3833,819,0.1581,131,131,27,131,0,0
+05200419,Am Heideberg,Brunsbütteler Damm,Spandau,1634,519,0.3433,191,191,15,133,0,0
+05200420,Staakener Straße,Brunsbütteler Damm,Spandau,5868,1527,0.1633,228,228,43,90,0,0
+05200421,Spandauer Straße,Brunsbütteler Damm,Spandau,4428,883,0.0388,26,26,4,0,0,0
+05200422,Werkstraße,Brunsbütteler Damm,Spandau,1211,142,0.0537,9,9,0,9,0,1
+05200423,Magistratsweg,Brunsbütteler Damm,Spandau,6753,1630,0.0015,0,0,0,0,0,0
+05200524,Döberitzer Weg,Heerstraße,Spandau,3387,657,0.0599,46,46,13,18,0,0
+05200525,Pillnitzer Weg,Heerstraße,Spandau,2549,617,0.1,60,60,17,0,0,0
+05200526,Rudolf-Wissell-Großsiedlung,Heerstraße,Spandau,5806,944,0.0,0,0,0,0,0,0
+05200527,Maulbeerallee,Heerstraße,Spandau,11987,1911,0.0435,85,82,35,0,1,1
+05200528,Weinmeisterhornweg,Heerstraße,Spandau,7355,2165,0.0528,100,100,6,3,0,0
+05200629,Borkumer Straße,Wilhelmstadt,Spandau,8439,1890,0.4136,571,204,170,144,1,0
+05200630,Wilhelmstadt West,Wilhelmstadt,Spandau,10090,1862,0.4867,713,0,0,0,1,0
+05200631,Wilhelmstadt Ost,Wilhelmstadt,Spandau,8652,1490,0.2626,308,10,15,10,1,0
+05200632,Tiefwerder,Wilhelmstadt,Spandau,3428,711,0.0385,15,15,9,15,0,0
+05200633,Graetschelsteig,Wilhelmstadt,Spandau,2178,606,0.0,0,0,0,0,1,1
+05200634,Börnicker Straße,Wilhelmstadt,Spandau,4374,1709,0.016,30,21,0,30,1,0
+05300735,Haveleck,Haselhorst,Spandau,4536,231,0.9709,200,200,535,200,0,0
+05300736,Zitadellenweg,Haselhorst,Spandau,3519,458,0.2046,68,68,37,68,0,0
+05300737,Gartenfelder Straße,Haselhorst,Spandau,11959,2652,0.0958,46,46,198,46,0,0
+05300838,Gartenfeld,Siemensstadt,Spandau,13,6,0.0,0,0,0,0,0,0
+05300839,Rohrdamm,Siemensstadt,Spandau,8711,1376,0.0374,51,15,6,0,1,1
+05300840,Nonnendammallee,Siemensstadt,Spandau,515,113,0.0466,7,7,0,3,0,0
+05300841,Siemensdamm,Siemensstadt,Spandau,4602,752,0.7734,616,576,131,0,0,0
+05400942,Alt-Gatow,Gatow/Kladow,Spandau,3684,1193,0.0353,33,33,3,33,0,0
+05400943,Jägerallee,Gatow/Kladow,Spandau,10538,2393,0.231,254,254,78,34,0,1
+05400944,Kladower Damm,Gatow/Kladow,Spandau,2187,829,0.0014,0,0,0,0,0,1
+05400945,Kafkastraße,Gatow/Kladow,Spandau,3628,1302,0.0176,12,12,0,12,0,0
+06100101,Fichtenberg,Schloßstraße,Steglitz-Zehlendorf,6899,2051,0.175,220,96,21,63,1,1
+06100102,Schloßstraße,Schloßstraße,Steglitz-Zehlendorf,9111,1888,0.93,1741,442,106,0,2,1
+06100103,Markelstraße,Schloßstraße,Steglitz-Zehlendorf,6149,1174,0.8567,964,508,146,0,0,0
+06100204,Munsterdamm,Albrechtstraße,Steglitz-Zehlendorf,6846,1532,0.1252,178,178,40,62,1,0
+06100205,Südende,Albrechtstraße,Steglitz-Zehlendorf,9863,2088,0.4466,857,466,120,0,0,1
+06100206,Stadtpark,Albrechtstraße,Steglitz-Zehlendorf,7738,1874,0.209,301,151,49,0,1,0
+06100207,Mittelstraße,Albrechtstraße,Steglitz-Zehlendorf,8200,1761,0.5551,883,425,97,0,0,1
+06100208,Bergstraße,Albrechtstraße,Steglitz-Zehlendorf,7095,1585,0.5366,804,310,85,0,0,0
+06100209,Feuerbachstraße,Albrechtstraße,Steglitz-Zehlendorf,9341,1910,0.6852,1334,1037,212,0,0,0
+06100210,Bismarckstraße,Albrechtstraße,Steglitz-Zehlendorf,4935,1147,0.5773,546,525,176,0,0,0
+06200311,Alt-Lankwitz,Lankwitz,Steglitz-Zehlendorf,4851,1427,0.0161,15,15,0,15,0,0
+06200312,Komponistenviertel Lankwitz,Lankwitz,Steglitz-Zehlendorf,6271,1738,0.1052,114,87,15,87,0,0
+06200313,Lankwitz Kirche,Lankwitz,Steglitz-Zehlendorf,7390,1639,0.0,0,0,0,0,1,1
+06200314,Kaiser-Wilhelm-Straße,Lankwitz,Steglitz-Zehlendorf,7270,1589,0.2275,335,335,96,0,0,0
+06200315,Gallwitzallee,Lankwitz,Steglitz-Zehlendorf,6976,1533,0.1935,74,74,170,0,0,0
+06200316,Belßstraße,Lankwitz,Steglitz-Zehlendorf,5819,1409,0.0627,94,94,25,0,0,3
+06200317,Lankwitz Süd,Lankwitz,Steglitz-Zehlendorf,6314,1851,0.0283,58,58,3,0,0,0
+06200418,Landweg,Ostpreußendamm,Steglitz-Zehlendorf,0,0,0.0,0,0,0,0,0,0
+06200419,Thermometersiedlung,Ostpreußendamm,Steglitz-Zehlendorf,4496,1087,0.0,0,0,0,0,0,1
+06200420,Lichterfelde Süd,Ostpreußendamm,Steglitz-Zehlendorf,7162,1982,0.0519,93,93,31,0,0,0
+06200421,Königsberger Straße,Ostpreußendamm,Steglitz-Zehlendorf,8492,2402,0.0357,45,45,15,0,1,1
+06200422,Oberhofer Platz,Ostpreußendamm,Steglitz-Zehlendorf,7044,1952,0.0683,124,103,18,0,0,1
+06200423,Schütte-Lanz-Straße,Ostpreußendamm,Steglitz-Zehlendorf,8574,2554,0.0054,19,19,0,0,0,1
+06300524,Berlepschstraße,Teltower Damm,Steglitz-Zehlendorf,5641,1671,0.0399,40,40,6,0,0,0
+06300525,Zehlendorf Süd,Teltower Damm,Steglitz-Zehlendorf,5844,1443,0.0,0,0,0,0,0,0
+06300526,Zehlendorf Mitte,Teltower Damm,Steglitz-Zehlendorf,3372,763,0.223,154,56,12,0,2,3
+06300527,Sundgauer Straße,Teltower Damm,Steglitz-Zehlendorf,8527,2243,0.0512,73,73,42,73,0,0
+06300528,Teltower Damm,Teltower Damm,Steglitz-Zehlendorf,10951,3621,0.0115,52,52,6,0,0,1
+06300629,Botanischer Garten,Drakestraße,Steglitz-Zehlendorf,7033,1796,0.1068,186,186,56,140,0,0
+06300630,Hindenburgdamm,Drakestraße,Steglitz-Zehlendorf,5479,1208,0.3134,291,119,25,0,0,1
+06300631,Goerzwerke,Drakestraße,Steglitz-Zehlendorf,3076,607,0.0078,0,0,3,0,0,0
+06300632,Schweizer Viertel,Drakestraße,Steglitz-Zehlendorf,13533,3196,0.2464,414,414,143,313,0,0
+06300633,Augustaplatz,Drakestraße,Steglitz-Zehlendorf,11925,3004,0.0583,139,121,15,121,1,0
+06300634,Lichterfelde West,Drakestraße,Steglitz-Zehlendorf,8287,2407,0.0064,3,3,0,3,0,0
+06400735,Wannsee,Zehlendorf Südwest,Steglitz-Zehlendorf,10057,3037,0.0066,21,21,0,0,0,1
+06400736,Düppel,Zehlendorf Südwest,Steglitz-Zehlendorf,5153,1514,0.0208,34,34,0,34,0,0
+06400737,Nikolassee,Zehlendorf Südwest,Steglitz-Zehlendorf,10844,3000,0.0167,27,27,3,6,1,1
+06400838,Krumme Lanke,Zehlendorf Nord,Steglitz-Zehlendorf,7367,2401,0.0,0,0,0,0,2,0
+06400839,Fischerhüttenstraße,Zehlendorf Nord,Steglitz-Zehlendorf,5408,1628,0.0682,133,133,18,3,0,0
+06400840,Fischtal,Zehlendorf Nord,Steglitz-Zehlendorf,7082,2086,0.221,438,438,42,0,0,1
+06400841,Zehlendorf Eiche,Zehlendorf Nord,Steglitz-Zehlendorf,6241,2064,0.1381,251,52,18,49,0,0
+06400842,Hüttenweg,Zehlendorf Nord,Steglitz-Zehlendorf,4761,881,0.0246,16,16,0,16,0,0
+06400843,Thielallee,Zehlendorf Nord,Steglitz-Zehlendorf,4699,1255,0.0353,24,18,6,24,1,0
+06400844,Dahlem,Zehlendorf Nord,Steglitz-Zehlendorf,7210,2069,0.0724,93,65,24,93,1,0
+07100101,Wittenbergplatz,Schöneberg Nordwest,Tempelhof-Schöneberg,9846,2512,1.0,2512,2122,312,759,0,0
+07100102,Kalckreuthstraße,Schöneberg Nordwest,Tempelhof-Schöneberg,8697,1772,0.7036,1229,1229,238,0,0,0
+07100103,Frobenstraße,Schöneberg Nordwest,Tempelhof-Schöneberg,8030,1291,0.5621,703,703,178,0,0,1
+07100204,Barbarossaplatz,Schöneberg Nordost,Tempelhof-Schöneberg,10867,2023,0.8656,1698,1577,443,0,0,1
+07100205,Alvenslebenstraße,Schöneberg Nordost,Tempelhof-Schöneberg,5224,912,0.5061,444,149,57,0,0,0
+07100206,Großgörschenstraße,Schöneberg Nordost,Tempelhof-Schöneberg,8256,1230,0.8358,1072,127,34,348,1,0
+07200307,Bayerischer Platz,Schöneberg Südwest,Tempelhof-Schöneberg,10567,2392,0.7695,1896,1141,222,0,0,0
+07200308,Volkspark (Rudolph-Wilde-Park),Schöneberg Südwest,Tempelhof-Schöneberg,10702,1829,0.8137,1314,997,358,0,0,0
+07200409,Belziger Straße,Schöneberg Südost,Tempelhof-Schöneberg,9303,1726,0.9869,1635,329,93,0,1,1
+07200410,Feurigstraße,Schöneberg Südost,Tempelhof-Schöneberg,5624,786,0.8129,600,0,0,0,0,1
+07200411,Julius-Leber-Brücke,Schöneberg Südost,Tempelhof-Schöneberg,2723,457,0.9758,448,0,0,0,0,0
+07200412,Schöneberger Linse,Schöneberg Südost,Tempelhof-Schöneberg,2673,192,1.0,192,192,255,100,0,0
+07200413,Cheruskerstraße,Schöneberg Südost,Tempelhof-Schöneberg,7741,1033,0.9576,980,175,85,21,1,0
+07200414,Hohenfriedbergstraße,Schöneberg Südost,Tempelhof-Schöneberg,3728,530,0.6419,390,4,0,97,1,0
+07300515,Taunusstraße,Friedenau West,Tempelhof-Schöneberg,7001,1545,1.0,1545,1545,342,843,0,0
+07300516,Odenwaldstraße,Friedenau West,Tempelhof-Schöneberg,8842,1840,0.9822,1807,1677,352,832,0,0
+07300517,Perelsplatz,Friedenau West,Tempelhof-Schöneberg,10755,2186,1.0,2186,548,294,642,1,0
+07300618,Ceciliengärten,Friedenau Ost,Tempelhof-Schöneberg,9213,2060,0.8077,1705,552,108,0,0,0
+07300619,Grazer Platz,Friedenau Ost,Tempelhof-Schöneberg,12209,2112,0.4887,1195,248,48,0,1,1
+07400720,Gontermannstraße,Tempelhof Nord,Tempelhof-Schöneberg,11707,2451,0.1086,259,259,67,259,0,0
+07400721,Paradestraße,Tempelhof Nord,Tempelhof-Schöneberg,7604,1145,0.1366,94,94,46,74,1,0
+07400822,Lindenhofsiedlung,Tempelhof Südwest,Tempelhof-Schöneberg,3299,597,0.6199,195,195,179,195,0,0
+07400823,Wittekindstraße,Tempelhof Südwest,Tempelhof-Schöneberg,9680,1976,0.1081,176,66,41,176,0,0
+07400824,Bosepark,Tempelhof Südwest,Tempelhof-Schöneberg,7376,1442,0.4066,438,0,0,438,1,0
+07400825,Friedrich-Karl-Straße,Tempelhof Südwest,Tempelhof-Schöneberg,7179,1117,0.7827,922,751,209,922,0,0
+07400826,Marienhöhe,Tempelhof Südwest,Tempelhof-Schöneberg,5025,1345,0.0105,16,16,3,16,0,0
+07400927,Rathaus Tempelhof,Tempelhof Südost,Tempelhof-Schöneberg,11433,2101,0.4505,651,529,283,636,0,0
+07400928,Germaniagarten,Tempelhof Südost,Tempelhof-Schöneberg,3979,441,0.1621,53,53,35,0,0,1
+07501029,Ringstraße,Mariendorf Nord,Tempelhof-Schöneberg,8611,1690,0.1066,101,101,71,0,0,0
+07501030,Machonstraße,Mariendorf Nord,Tempelhof-Schöneberg,8854,2008,0.2689,368,368,120,279,0,0
+07501031,Eisenacher Straße,Mariendorf Nord,Tempelhof-Schöneberg,9181,2384,0.0979,226,226,48,226,0,0
+07501032,Imbrosweg,Mariendorf Nord,Tempelhof-Schöneberg,6473,1338,0.0412,13,13,52,13,0,0
+07501133,Fritz-Werner-Straße,Mariendorf Süd,Tempelhof-Schöneberg,8346,2142,0.1949,354,354,123,0,0,1
+07501134,Hundsteinweg,Mariendorf Süd,Tempelhof-Schöneberg,10618,3271,0.0761,190,190,37,152,0,0
+07501135,Birnhornweg,Mariendorf Süd,Tempelhof-Schöneberg,2261,649,0.0018,0,0,0,0,0,0
+07601236,Marienfelder Allee Nordwest,Marienfelde Nord,Tempelhof-Schöneberg,10390,2256,0.08,271,271,39,31,0,1
+07601237,Kirchstraße,Marienfelde Nord,Tempelhof-Schöneberg,4783,1245,0.0713,45,45,9,45,0,0
+07601238,Marienfelde Nordost,Marienfelde Nord,Tempelhof-Schöneberg,2847,832,0.0362,21,21,13,18,0,0
+07601339,Tirschenreuther Ring West,Marienfelde Süd,Tempelhof-Schöneberg,5774,1549,0.0,0,0,0,0,0,0
+07601340,Tirschenreuther Ring Ost,Marienfelde Süd,Tempelhof-Schöneberg,6346,1612,0.0005,0,0,0,0,0,0
+07601341,Diedersdorfer Weg,Marienfelde Süd,Tempelhof-Schöneberg,2159,648,0.0662,7,7,9,7,0,0
+07601442,Kettinger Straße,Lichtenrade Nord,Tempelhof-Schöneberg,10371,2882,0.0599,219,219,31,219,0,0
+07601443,Töpchiner Weg,Lichtenrade Nord,Tempelhof-Schöneberg,10804,2888,0.1305,409,409,72,409,0,0
+07601544,John-Locke-Straße,Lichtenrade Süd,Tempelhof-Schöneberg,9441,2258,0.0198,43,37,3,43,1,0
+07601545,Nahariyastraße,Lichtenrade Süd,Tempelhof-Schöneberg,8565,1914,0.0159,39,39,3,39,0,0
+07601546,Franziusweg,Lichtenrade Süd,Tempelhof-Schöneberg,6954,1804,0.0437,70,70,0,70,0,0
+07601547,Horstwalder Straße,Lichtenrade Süd,Tempelhof-Schöneberg,3886,1102,0.0,0,0,0,0,0,0
+07601548,Wittelsbacherstraße,Lichtenrade Süd,Tempelhof-Schöneberg,2888,857,0.0,0,0,0,0,0,0
+08100101,Hasenheide,Schillerpromenade,Neukölln,4671,573,0.7086,386,192,40,0,0,0
+08100102,Schillerpromenade Nord,Schillerpromenade,Neukölln,8188,795,0.8392,636,0,0,0,2,1
+08100103,Schillerpromenade Süd,Schillerpromenade,Neukölln,7157,714,0.6881,396,0,0,0,2,1
+08100104,Wartheplatz,Schillerpromenade,Neukölln,6686,588,0.5565,291,46,34,0,0,0
+08100105,Silbersteinstraße,Schillerpromenade,Neukölln,6414,840,0.2507,106,106,59,0,0,0
+08100206,Flughafenstraße,Neuköllner Mitte/Zentrum,Neukölln,9322,1033,0.9581,1011,293,84,0,0,1
+08100207,Rollberg,Neuköllner Mitte/Zentrum,Neukölln,7407,1058,0.3892,299,0,0,0,0,0
+08100208,Körnerpark,Neuköllner Mitte/Zentrum,Neukölln,12034,1174,0.8992,998,0,0,0,3,1
+08100209,Glasower Straße,Neuköllner Mitte/Zentrum,Neukölln,8964,971,0.8119,746,0,9,0,0,0
+08100310,Maybachufer,Reuterstraße,Neukölln,7555,749,1.0,749,0,0,0,0,1
+08100311,Reuterplatz,Reuterstraße,Neukölln,7103,758,0.9276,680,0,0,0,1,1
+08100312,Weichselplatz,Reuterstraße,Neukölln,11671,1165,0.8765,959,37,25,0,1,0
+08100313,Bouchéstraße,Reuterstraße,Neukölln,3722,656,0.1405,77,0,0,0,0,0
+08100314,Donaustraße,Reuterstraße,Neukölln,7993,756,1.0,756,0,0,0,1,1
+08100415,Ganghoferstraße,Rixdorf,Neukölln,6403,680,0.9583,595,110,70,0,0,0
+08100416,Alt-Rixdorf,Rixdorf,Neukölln,6603,737,0.7969,566,62,31,0,0,1
+08100417,Braunschweiger Straße,Rixdorf,Neukölln,9621,900,0.8065,704,100,73,0,1,0
+08100418,Hertzbergplatz,Rixdorf,Neukölln,9227,1111,0.7175,638,43,9,0,2,1
+08100419,Treptower Straße Nord,Rixdorf,Neukölln,7372,748,0.2986,230,6,3,0,0,0
+08100520,Weiße Siedlung,Köllnische Heide,Neukölln,5751,744,0.0021,0,0,0,0,0,0
+08100521,Schulenburgpark,Köllnische Heide,Neukölln,9320,1460,0.1189,96,96,76,0,0,1
+08200622,Jahnstraße,Britz Nord,Neukölln,5852,571,0.615,311,22,13,251,1,0
+08200623,Park am Buschkrug,Britz Nord,Neukölln,6360,1219,0.133,99,99,54,99,0,0
+08200624,Tempelhofer Weg,Britz Nord,Neukölln,9073,1686,0.1258,282,282,55,282,0,0
+08200725,Mohriner Allee Nord,Britz,Neukölln,2537,631,0.1707,79,79,15,79,0,0
+08200726,Hufeisensiedlung,Britz,Neukölln,6285,1376,0.0014,0,0,0,0,0,0
+08200727,Parchimer Allee Süd,Britz,Neukölln,8089,1942,0.0457,245,245,3,245,0,0
+08200728,Ortolanweg,Britz,Neukölln,1197,372,0.0125,0,0,0,0,0,0
+08200729,Britzer Garten,Britz,Neukölln,1860,382,0.0118,0,0,0,0,1,0
+08200730,Handwerker-Siedlung,Britz,Neukölln,3368,924,0.033,39,39,7,39,0,0
+08200831,Buckow West,Buckow,Neukölln,8260,2154,0.0539,132,132,6,132,0,0
+08200832,Buckow Mitte,Buckow,Neukölln,12822,3151,0.0329,122,122,24,0,0,1
+08200833,Buckow Ost,Buckow,Neukölln,9451,1987,0.0606,58,58,42,0,0,0
+08300934,Gropiusstadt Nord-West,Gropiusstadt West,Neukölln,12645,3141,0.0392,148,148,16,0,0,3
+08300935,Gropiusstadt Süd-West,Gropiusstadt West,Neukölln,7670,2208,0.0134,60,60,0,0,0,2
+08301036,Gropiusstadt Mitte,Gropiusstadt Ost,Neukölln,7824,1794,0.0,0,0,0,0,0,0
+08301037,Gropiusstadt Süd-Ost,Gropiusstadt Ost,Neukölln,11067,2199,0.0409,72,72,15,0,0,1
+08401138,Goldhähnchenweg,Buckow Nord,Neukölln,2946,892,0.074,6,6,15,6,0,0
+08401139,Vogelviertel Süd,Buckow Nord,Neukölln,4170,1177,0.0624,39,39,21,0,0,0
+08401140,Vogelviertel Nord,Buckow Nord,Neukölln,2673,662,0.0,0,0,0,0,0,0
+08401241,Blumenviertel,Rudow,Neukölln,8396,2169,0.0716,122,122,56,17,0,0
+08401242,Zittauer Straße,Rudow,Neukölln,6902,1881,0.1001,160,57,28,93,1,0
+08401243,Alt-Rudow,Rudow,Neukölln,10085,2568,0.1357,321,321,97,193,0,1
+08401244,Waßmannsdorfer Chaussee,Rudow,Neukölln,7305,2031,0.1573,292,292,44,153,0,0
+08401245,Frauenviertel,Rudow,Neukölln,3690,730,0.1702,188,29,21,188,1,0
+08401246,Waltersdorfer Chaussee Ost,Rudow,Neukölln,7893,1947,0.0519,124,124,25,63,0,0
+09100101,Alt-Treptow,Alt-Treptow,Treptow-Köpenick,13491,1414,0.7011,947,680,352,33,0,0
+09100202,Plänterwald West,Plänterwald,Treptow-Köpenick,4273,635,0.4842,239,239,124,239,0,0
+09100203,Plänterwald Ost,Plänterwald,Treptow-Köpenick,7596,1553,0.0,0,0,0,0,1,0
+09100304,Baumschulenweg West,Baumschulenweg,Treptow-Köpenick,12065,2679,0.2443,572,403,164,0,1,2
+09100305,Baumschulenweg Ost,Baumschulenweg,Treptow-Köpenick,4428,632,0.4359,203,203,136,0,0,0
+09100306,Späthsfelde,Baumschulenweg,Treptow-Köpenick,3099,724,0.1065,80,80,21,80,0,0
+09100407,Johannisthal West,Johannisthal,Treptow-Köpenick,8671,2430,0.0032,19,19,0,0,0,1
+09100408,Johannisthal Ost,Johannisthal,Treptow-Köpenick,8881,1491,0.4856,769,769,211,0,0,0
+09100409,Landschaftspark Adlershof,Johannisthal,Treptow-Köpenick,5208,701,0.3475,243,243,111,234,0,0
+09200510,Helmholtz-Kiez,Oberschöneweide,Treptow-Köpenick,8150,768,0.8764,486,486,426,3,0,0
+09200511,Griechischer Park,Oberschöneweide,Treptow-Köpenick,13252,1619,0.4474,382,197,132,0,1,2
+09200512,Wuhlheide,Oberschöneweide,Treptow-Köpenick,4444,478,0.4577,172,92,104,92,2,0
+09200613,Bahnhof Schöneweide,Niederschöneweide,Treptow-Köpenick,11227,1203,0.447,383,383,349,101,0,1
+09200614,Oberspree,Niederschöneweide,Treptow-Köpenick,4160,1038,0.026,9,9,3,9,0,0
+09200715,Wista,Adlershof,Treptow-Köpenick,4355,306,0.9343,272,272,375,272,0,0
+09200716,Dörpfeldstraße West,Adlershof,Treptow-Köpenick,8373,1376,0.4358,355,255,138,0,0,0
+09200717,Dörpfeldstraße Ost,Adlershof,Treptow-Köpenick,10214,1734,0.2956,380,233,49,0,1,1
+09200818,Spindlersfeld,Köllnische Vorstadt/Spindlersfeld,Treptow-Köpenick,4677,599,0.5578,208,208,129,0,0,0
+09200819,Köllnische Vorstadt,Köllnische Vorstadt/Spindlersfeld,Treptow-Köpenick,8928,1385,0.1959,225,225,104,22,0,0
+09300920,Dorf Altglienicke,Altglienicke,Treptow-Köpenick,13331,2533,0.2427,408,408,275,318,0,0
+09300921,Preußen Siedlung,Altglienicke,Treptow-Köpenick,3045,575,0.1655,70,70,36,70,0,0
+09300922,Kosmos Viertel,Altglienicke,Treptow-Köpenick,6082,1197,0.0,0,0,0,0,1,1
+09300923,Kölner Viertel,Altglienicke,Treptow-Köpenick,9537,1329,0.097,223,196,49,33,0,0
+09301024,Falkenberg,Bohnsdorf,Treptow-Köpenick,3786,672,0.4551,117,117,248,6,0,0
+09301025,Alt-Bohnsdorf,Bohnsdorf,Treptow-Köpenick,11905,2627,0.16,365,365,109,85,0,1
+09301126,Grünau,Grünau,Treptow-Köpenick,8551,2045,0.3407,428,428,239,428,0,0
+09301227,Karolinenhof,Schmöckwitz,Treptow-Köpenick,1851,575,0.0,0,0,0,0,0,0
+09301228,Schmöckwitz/Rauchfangswerder,Schmöckwitz,Treptow-Köpenick,2677,645,0.0183,15,15,3,15,0,0
+09401329,Kietzer Feld/Nachtheide,Köpenick Süd,Treptow-Köpenick,11859,3452,0.0736,278,254,28,263,0,0
+09401330,Wendenschloß,Köpenick Süd,Treptow-Köpenick,1889,546,0.1837,120,120,15,120,0,0
+09401431,Allende I,Allende-Viertel,Treptow-Köpenick,6101,2146,0.1285,211,0,0,0,0,1
+09401432,Siedlung Kämmereiheide,Allende-Viertel,Treptow-Köpenick,1577,371,0.0323,24,24,3,0,0,0
+09401433,Allende II,Allende-Viertel,Treptow-Köpenick,4207,1586,0.0321,132,132,0,0,1,0
+09401534,Altstadt Köpenick,Altstadt Köpenick,Treptow-Köpenick,7411,1137,0.6623,661,516,264,67,0,0
+09401635,Müggelheim,Müggelheim,Treptow-Köpenick,7015,1918,0.0063,9,9,0,9,0,0
+09501736,Hirschgarten,Friedrichshagen,Treptow-Köpenick,4661,1247,0.0826,92,92,33,0,0,0
+09501737,Alt-Friedrichshagen,Friedrichshagen,Treptow-Köpenick,14353,4098,0.1383,473,241,84,27,1,1
+09501838,Rahnsdorf,Rahnsdorf,Treptow-Köpenick,11227,2934,0.0788,53,53,125,15,1,1
+09501939,Bahnhofstraße,Dammvorstadt,Treptow-Köpenick,6763,1215,0.5329,435,371,269,0,0,1
+09501940,Güterbahnhof Köpenick,Dammvorstadt,Treptow-Köpenick,2773,422,0.4919,202,12,15,0,1,1
+09501941,Friedrichshagener Straße,Dammvorstadt,Treptow-Köpenick,2888,793,0.0339,10,10,3,0,0,0
+09502042,Mittelheide,Köpenick Nord,Treptow-Köpenick,4484,1097,0.2516,252,39,15,39,0,0
+09502043,Dammheide,Köpenick Nord,Treptow-Köpenick,9144,2759,0.0653,89,41,9,41,0,0
+10100101,Marzahn West,Marzahn Nord,Marzahn-Hellersdorf,5826,1001,0.0,0,0,0,0,0,0
+10100102,Rosenbecker Straße,Marzahn Nord,Marzahn-Hellersdorf,3725,684,0.1243,42,0,0,42,0,0
+10100103,Wittenberger Straße,Marzahn Nord,Marzahn-Hellersdorf,8113,1820,0.0027,6,0,0,6,1,0
+10100104,Golliner Straße,Marzahn Nord,Marzahn-Hellersdorf,7669,1179,0.0,0,0,0,0,0,0
+10100205,Gewerbegebiet Bitterfelder Straße,Marzahn Mitte,Marzahn-Hellersdorf,1247,62,0.0265,0,0,0,0,0,0
+10100206,Wuhletalstraße,Marzahn Mitte,Marzahn-Hellersdorf,11801,2658,0.101,42,42,136,0,0,0
+10100207,Ahrensfelder Berge,Marzahn Mitte,Marzahn-Hellersdorf,8362,1809,0.0,0,0,0,0,0,0
+10100208,Bürgerpark,Marzahn Mitte,Marzahn-Hellersdorf,10398,2831,0.13,189,0,0,0,2,1
+10100209,Lea-Grundig-Straße,Marzahn Mitte,Marzahn-Hellersdorf,9691,2180,0.1111,58,0,0,0,1,1
+10100210,Marzahner Promenade,Marzahn Mitte,Marzahn-Hellersdorf,10853,3140,0.0,0,0,0,0,2,2
+10100311,Marzahner Chaussee,Marzahn Süd,Marzahn-Hellersdorf,2970,529,0.3862,64,61,59,64,0,0
+10100312,Springpfuhl,Marzahn Süd,Marzahn-Hellersdorf,16407,4325,0.1461,652,0,0,652,1,0
+10100313,Alt-Marzahn,Marzahn Süd,Marzahn-Hellersdorf,5021,1422,0.0878,175,126,6,0,1,0
+10100314,Auersbergstraße,Marzahn Süd,Marzahn-Hellersdorf,6418,2046,0.0176,9,9,3,9,0,0
+10100315,Bärenstein,Marzahn Süd,Marzahn-Hellersdorf,8408,2023,0.0,0,0,0,0,0,0
+10100316,Landsberger Tor,Marzahn Süd,Marzahn-Hellersdorf,3675,1036,0.2416,408,0,0,0,2,1
+10200417,Zossener Straße,Hellersdorf Nord,Marzahn-Hellersdorf,8039,905,0.1621,150,150,80,0,0,1
+10200418,Kyritzer Straße,Hellersdorf Nord,Marzahn-Hellersdorf,7506,1278,0.3024,268,0,0,0,1,1
+10200419,Havelländer Ring,Hellersdorf Nord,Marzahn-Hellersdorf,4336,526,0.1958,28,28,114,0,0,0
+10200420,Gut Hellersdorf,Hellersdorf Nord,Marzahn-Hellersdorf,9150,1308,0.0096,33,33,0,0,0,1
+10200421,Helle Mitte,Hellersdorf Nord,Marzahn-Hellersdorf,1745,227,0.7324,184,0,0,0,1,0
+10200422,Hellersdorfer Promenade,Hellersdorf Nord,Marzahn-Hellersdorf,7358,963,0.1021,166,166,64,0,0,1
+10200423,Böhlener Straße,Hellersdorf Nord,Marzahn-Hellersdorf,6284,618,0.0672,22,22,35,19,0,0
+10200524,Adele-Sandrock-Straße,Hellersdorf Ost,Marzahn-Hellersdorf,12037,2051,0.1101,82,82,176,82,0,0
+10200525,Schleipfuhl,Hellersdorf Ost,Marzahn-Hellersdorf,5407,718,0.0,0,0,0,0,0,0
+10200526,Boulevard Kastanienallee,Hellersdorf Ost,Marzahn-Hellersdorf,6311,770,0.0146,3,3,13,0,0,1
+10200627,Am Kienberg,Hellersdorf Süd,Marzahn-Hellersdorf,3733,744,0.0,0,0,0,0,1,0
+10200628,Neue Grottkauer Straße,Hellersdorf Süd,Marzahn-Hellersdorf,6490,917,0.0005,3,3,0,0,0,1
+10200629,Teterower Ring,Hellersdorf Süd,Marzahn-Hellersdorf,9534,2743,0.0582,146,146,47,0,0,0
+10200630,Cecilienplatz,Hellersdorf Süd,Marzahn-Hellersdorf,7003,1915,0.0097,3,3,0,0,0,1
+10300731,Oberfeldstraße,Biesdorf,Marzahn-Hellersdorf,7681,2317,0.034,87,87,12,87,0,0
+10300732,Buckower Ring,Biesdorf,Marzahn-Hellersdorf,7256,1667,0.1224,76,73,112,76,1,0
+10300733,Alt-Biesdorf,Biesdorf,Marzahn-Hellersdorf,5260,1073,0.2812,181,88,61,0,1,1
+10300734,Biesdorf Süd,Biesdorf,Marzahn-Hellersdorf,10694,2973,0.263,681,577,92,377,0,0
+10400835,Kaulsdorf Nord,Kaulsdorf,Marzahn-Hellersdorf,7895,2013,0.1113,195,195,37,0,0,0
+10400836,Alt-Kaulsdorf,Kaulsdorf,Marzahn-Hellersdorf,3977,1073,0.0254,28,28,0,28,0,0
+10400837,Kaulsdorf Süd,Kaulsdorf,Marzahn-Hellersdorf,7955,2260,0.0911,181,181,24,181,0,0
+10400938,Mahlsdorf Nord,Mahlsdorf,Marzahn-Hellersdorf,10318,2659,0.1968,444,444,90,444,0,0
+10400939,Alt-Mahlsdorf,Mahlsdorf,Marzahn-Hellersdorf,4465,1190,0.0773,98,98,12,98,0,0
+10400940,Elsensee,Mahlsdorf,Marzahn-Hellersdorf,5816,1710,0.0005,0,0,0,0,0,0
+10400941,Pilgramer Straße,Mahlsdorf,Marzahn-Hellersdorf,9853,2486,0.1026,123,123,59,123,0,0
+11100101,Dörfer Malchow-Wartenberg,"Malchow, Wartenberg und Falkenberg",Lichtenberg,3393,828,0.1621,172,172,9,172,0,0
+11100102,Dorf Falkenberg,"Malchow, Wartenberg und Falkenberg",Lichtenberg,3276,318,0.5919,79,64,177,79,0,0
+11100203,Falkenberg Ost,Neu-Hohenschönhausen Nord,Lichtenberg,9448,1590,0.0,0,0,0,0,0,0
+11100204,Falkenberg West,Neu-Hohenschönhausen Nord,Lichtenberg,7428,1362,0.0,0,0,0,0,1,0
+11100205,Wartenberg Süd,Neu-Hohenschönhausen Nord,Lichtenberg,6736,1366,0.0019,3,0,0,3,0,0
+11100206,Wartenberg Nord,Neu-Hohenschönhausen Nord,Lichtenberg,7885,1400,0.0,0,0,0,0,3,0
+11100307,Zingster Straße Ost,Neu-Hohenschönhausen Süd,Lichtenberg,11708,3183,0.0127,43,0,0,0,2,1
+11100308,Zingster Straße West,Neu-Hohenschönhausen Süd,Lichtenberg,9869,1995,0.0003,0,0,0,0,0,0
+11100309,Mühlengrund,Neu-Hohenschönhausen Süd,Lichtenberg,6572,1764,0.1318,49,49,128,0,0,0
+11200410,Malchower Weg,Alt-Hohenschönhausen Nord,Lichtenberg,10470,2020,0.2595,266,266,270,94,0,0
+11200411,Hauptstraße,Alt-Hohenschönhausen Nord,Lichtenberg,6682,1839,0.0928,36,36,48,36,0,0
+11200512,Orankesee,Alt-Hohenschönhausen Süd,Lichtenberg,4087,957,0.0739,49,0,0,49,2,0
+11200513,Große-Leege-Straße,Alt-Hohenschönhausen Süd,Lichtenberg,10410,1444,0.3015,308,0,0,308,2,0
+11200514,Landsberger Allee,Alt-Hohenschönhausen Süd,Lichtenberg,16873,3755,0.175,263,128,144,263,2,0
+11200515,Weiße Taube,Alt-Hohenschönhausen Süd,Lichtenberg,5317,915,0.2398,180,108,102,180,0,0
+11300616,Hohenschönhauser Straße,Fennpfuhl,Lichtenberg,6072,1511,0.0005,3,3,0,3,0,0
+11300617,Fennpfuhlpark,Fennpfuhl,Lichtenberg,4400,1334,0.0295,6,0,0,6,2,0
+11300618,Storkower Bogen,Fennpfuhl,Lichtenberg,3867,708,0.0478,30,9,34,30,0,0
+11300619,Rudolf-Seiffert-Park,Fennpfuhl,Lichtenberg,8924,2025,0.1636,408,0,0,200,1,0
+11300620,Fennpfuhl Ost,Fennpfuhl,Lichtenberg,11376,2512,0.0511,86,0,0,0,0,0
+11300721,Herzbergstraße,Alt-Lichtenberg,Lichtenberg,7188,712,0.2008,42,42,185,42,0,0
+11300722,Rathaus Lichtenberg,Alt-Lichtenberg,Lichtenberg,10330,1704,0.2863,259,0,0,0,3,0
+11300723,Bornitzstraße,Alt-Lichtenberg,Lichtenberg,2549,155,0.359,85,82,63,82,0,0
+11300724,Roedeliusplatz,Alt-Lichtenberg,Lichtenberg,4347,582,0.2144,61,0,0,46,1,0
+11300725,Nibelungenviertel,Alt-Lichtenberg,Lichtenberg,10333,1311,0.2566,199,178,178,156,0,0
+11300826,Frankfurter Allee Süd,Frankfurter Allee Süd,Lichtenberg,10506,2101,0.2116,119,12,41,12,1,0
+11400927,Victoriastadt,Neu-Lichtenberg,Lichtenberg,4137,202,0.8235,169,0,12,169,1,0
+11400928,Nöldnerplatz,Neu-Lichtenberg,Lichtenberg,3112,247,0.4659,45,3,46,45,1,0
+11400929,Weitlingkiez,Neu-Lichtenberg,Lichtenberg,16969,1516,0.3565,551,194,80,143,1,0
+11400930,Zachertstraße,Neu-Lichtenberg,Lichtenberg,4708,818,0.1298,70,70,27,0,0,1
+11400931,Massower Straße,Neu-Lichtenberg,Lichtenberg,7178,1776,0.3059,304,148,70,0,0,0
+11401032,Rosenfelder Ring,Friedrichsfelde Nord,Lichtenberg,6297,1184,0.3133,76,76,182,0,0,0
+11401033,Gensinger Straße,Friedrichsfelde Nord,Lichtenberg,6845,1282,0.026,13,13,6,13,0,0
+11401034,Tierpark,Friedrichsfelde Nord,Lichtenberg,3412,857,0.0,0,0,0,0,0,0
+11401135,Dolgenseestraße,Friedrichsfelde Süd,Lichtenberg,11215,2727,0.1435,33,0,0,33,2,0
+11401136,Volkradstraße,Friedrichsfelde Süd,Lichtenberg,8363,2170,0.0,0,0,0,0,0,0
+11401137,Erieseering,Friedrichsfelde Süd,Lichtenberg,9143,2140,0.1622,374,0,0,299,2,0
+11501238,Rummelsburg,Rummelsburger Bucht,Lichtenberg,4973,502,0.7559,454,398,183,454,0,0
+11501339,Karlshorst West,Karlshorst,Lichtenberg,10528,1454,0.4176,655,403,168,655,0,0
+11501340,Karlshorst Nord,Karlshorst,Lichtenberg,11145,2362,0.2836,441,128,129,441,1,0
+11501341,Karlshorst Süd,Karlshorst,Lichtenberg,10184,1150,0.4283,262,143,323,262,0,0
+12100101,Letteplatz,Ost 1 - Reginhardstraße,Reinickendorf,11180,1640,0.3197,541,257,115,25,0,0
+12100102,Hausotterplatz,Ost 1 - Reginhardstraße,Reinickendorf,9883,1555,0.294,337,337,160,0,0,1
+12100103,Breitkopfbecken,Ost 1 - Reginhardstraße,Reinickendorf,7650,1408,0.1614,176,37,21,0,1,0
+12100204,Schäfersee,Ost 2 - Alt-Reinickendorf,Reinickendorf,9529,1798,0.0712,81,0,0,0,1,1
+12100205,Teichstraße,Ost 2 - Alt-Reinickendorf,Reinickendorf,14329,2612,0.0912,124,124,58,16,0,0
+12100206,Humboldtstraße,Ost 2 - Alt-Reinickendorf,Reinickendorf,4763,1045,0.025,28,28,9,0,0,0
+12200307,Reinickes Hof,West 4 - Auguste-Viktoria-Allee,Reinickendorf,2829,543,0.0912,9,9,42,0,0,0
+12200308,Meller Bogen,West 4 - Auguste-Viktoria-Allee,Reinickendorf,5905,1423,0.0007,0,0,0,0,0,1
+12200309,Scharnweberstraße,West 4 - Auguste-Viktoria-Allee,Reinickendorf,11290,1801,0.2394,233,233,137,0,0,2
+12200310,Klixstraße,West 4 - Auguste-Viktoria-Allee,Reinickendorf,8399,1390,0.2561,221,221,161,0,0,0
+12200411,Schumacher-Quartier,West 1 - Tegel-Süd/Flughafensee,Reinickendorf,304,38,0.3947,9,9,10,0,0,0
+12200412,Waldidyll/Flughafensee,West 1 - Tegel-Süd/Flughafensee,Reinickendorf,6503,1386,0.1204,69,69,90,57,1,1
+12200413,Tegel Süd,West 1 - Tegel-Süd/Flughafensee,Reinickendorf,7969,1747,0.0361,67,0,0,0,0,0
+12200414,TXL,West 1 - Tegel-Süd/Flughafensee,Reinickendorf,2593,476,0.0,0,0,0,0,0,0
+12200515,Alt-Tegel,West 5 - Tegel,Reinickendorf,11434,3315,0.6214,1683,39,0,0,3,2
+12400616,Konradshöhe/Tegelort,West 2 - Heiligensee/Konradshöhe,Reinickendorf,6109,1910,0.009,18,18,0,18,0,1
+12400617,Alt-Heiligensee,West 2 - Heiligensee/Konradshöhe,Reinickendorf,6591,2028,0.0258,21,21,7,18,0,1
+12400618,Heiligensee Nord,West 2 - Heiligensee/Konradshöhe,Reinickendorf,3788,1063,0.0,0,0,0,0,0,0
+12400619,Heiligensee,West 2 - Heiligensee/Konradshöhe,Reinickendorf,7727,2403,0.0189,43,43,6,0,0,1
+12400720,Frohnau West,Nord 1 - Frohnau/Hermsdorf,Reinickendorf,8415,2833,0.0101,21,0,0,0,0,0
+12400721,Frohnau Ost,Nord 1 - Frohnau/Hermsdorf,Reinickendorf,7894,2388,0.0205,9,9,0,9,1,1
+12400722,Hermsdorf West,Nord 1 - Frohnau/Hermsdorf,Reinickendorf,8352,2602,0.0133,21,21,9,0,0,0
+12400723,Hermsdorf Ost/Waldsee,Nord 1 - Frohnau/Hermsdorf,Reinickendorf,8078,2511,0.0182,15,15,9,0,0,1
+12500824,Ziekowstraße/Freie Scholle,West 3 - Borsigwalde/Freie Scholle,Reinickendorf,9735,2736,0.0047,13,13,0,13,0,1
+12500825,Borsigwalde,West 3 - Borsigwalde/Freie Scholle,Reinickendorf,7070,1458,0.1577,216,216,56,140,0,0
+12500926,Wittenau Mitte,Nord 2 - Waidmannslust/Wittenau/Lübars,Reinickendorf,5193,1634,0.1425,308,302,26,0,0,0
+12500927,Wittenau Nord,Nord 2 - Waidmannslust/Wittenau/Lübars,Reinickendorf,7126,1863,0.1299,115,81,87,0,1,1
+12500928,Waidmannslust,Nord 2 - Waidmannslust/Wittenau/Lübars,Reinickendorf,5227,1370,0.0561,48,48,4,0,1,1
+12500929,Lübars,Nord 2 - Waidmannslust/Wittenau/Lübars,Reinickendorf,5058,1429,0.0581,54,54,21,27,0,1
+12500930,Wittenau Süd,Nord 2 - Waidmannslust/Wittenau/Lübars,Reinickendorf,9830,2222,0.0106,43,43,3,0,0,1
+12601031,Lübarser Straße,Rollbergesiedlung,Reinickendorf,3369,1050,0.1514,112,112,22,43,0,0
+12601032,Rollbergesiedlung,Rollbergesiedlung,Reinickendorf,6434,1029,0.0085,7,7,0,0,0,0
+12601133,Treuenbrietzener Straße,MV Nord,Reinickendorf,11470,2163,0.0008,6,6,0,0,0,1
+12601134,Märkisches Zentrum,MV Nord,Reinickendorf,15947,3303,0.1046,113,88,145,0,1,1
+12601235,Dannenwalder Weg,MV Süd,Reinickendorf,10566,1714,0.0,0,0,0,0,0,2
+12601236,Schorfheidestraße,MV Süd,Reinickendorf,3216,879,0.0569,39,39,9,0,0,0
