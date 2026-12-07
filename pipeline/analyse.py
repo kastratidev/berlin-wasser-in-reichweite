@@ -132,13 +132,15 @@ def greedy_sites(cand_xy: np.ndarray, demand_xy: np.ndarray, demand_w: np.ndarra
     lists = tree.query_ball_point(cand_xy, r=radius)
     lengths = np.array([len(lst) for lst in lists])
     flat = np.fromiter((i for lst in lists for i in lst), dtype=np.int64, count=int(lengths.sum()))
-    starts = np.concatenate([[0], np.cumsum(lengths)[:-1]])
+    # Zu welchem Kandidaten gehoert jeder Eintrag in flat? (robust auch fuer Kandidaten ohne Bedarf im Radius)
+    owner = np.repeat(np.arange(len(cand_xy)), lengths)
     covered = np.zeros(len(demand_xy), dtype=bool)
     picks = []
     for rank in range(1, k + 1):
-        w = np.where(covered[flat], 0, demand_w[flat]) if len(flat) else np.array([])
-        gains = np.add.reduceat(w, starts) if len(flat) else np.zeros(len(cand_xy))
-        gains = np.where(lengths > 0, gains, 0)
+        if not len(flat):
+            break
+        w = np.where(covered[flat], 0, demand_w[flat]).astype(np.float64)
+        gains = np.rint(np.bincount(owner, weights=w, minlength=len(cand_xy))).astype(np.int64)
         best = int(np.argmax(gains))
         if gains[best] <= 0:
             break

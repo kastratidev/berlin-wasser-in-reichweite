@@ -54,8 +54,8 @@ def texte(d: dict) -> dict[str, str]:
         f"Stadtklima 2022. Bewertet sind Blöcke mit {pct(s['anteil_einwohner_mit_hitzebewertung'])} der Einwohner; „ungünstig“ und "
         "„sehr ungünstig“ gelten als hitzebelastet.\n"
         f"4. Luftlinie (KD-Baum, scipy) zum nächsten Trinkbrunnen in Betrieb ({s['brunnen_in_betrieb']} von {s['brunnen_gesamt']}) "
-        f"und zum nächsten Kühlen Raum. Grenzen: {rb} m (größter Einzugsbereich wohnungsnaher Grünanlagen im Umweltatlas) und "
-        f"{n(rk)} m; Vergleichsrechnung mit 300 und 1.000 m.\n"
+        f"und zum nächsten Kühlen Raum. Grenze für Trinkbrunnen {rb} m (größter Einzugsbereich wohnungsnaher Grünanlagen im Umweltatlas), "
+        f"für Kühle Räume {n(rk)} m; für Trinkbrunnen zusätzlich Vergleichsrechnung mit 300 und 1.000 m.\n"
         "5. Hitzeempfindlich: Menschen ab 65 und Kinder unter 6. Summen je Planungsraum (LOR 2021) und Bezirk.\n"
         f"6. Suchräume: gieriges Maximum-Coverage-Verfahren über alle hitzebelasteten Wohnblöcke, {len(v)} Runden, Radius {rb} m.\n"
         "7. Öffnungstage der Kühlen Räume werden per Mustererkennung aus dem Freitext gelesen (Mo bis So, Bereiche wie Mo-Fr).\n"
@@ -65,7 +65,8 @@ def texte(d: dict) -> dict[str, str]:
         "Darstellungstests (Desktop, Mobil, Dunkelmodus).\n"
         "Generative KI: Claude (Anthropic) für Recherche der Datensätze, Programmcode, Textentwürfe, Testfälle und Prüfungen; "
         "alle Zahlen entstehen im offenen Skript, die Verantwortung für Inhalt und Richtigkeit liegt beim Autor.\n"
-        "Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Hitzebewertung von 2022, Kühle Räume nur so vollständig wie die Meldungen."
+        "Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Hitzebewertung von 2022, Kühle Räume nur so vollständig wie die Meldungen.\n"
+        "Aufbereitungsskripte: https://github.com/kastratidev/berlin-wasser-in-reichweite (Ordner pipeline, Anleitung im README)."
     )
     ki = (
         "Claude (Anthropic): Recherche der passenden Datensätze, Programmcode für Auswertung und Webseite, Textentwürfe, "

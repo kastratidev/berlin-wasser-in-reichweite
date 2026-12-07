@@ -128,6 +128,18 @@ def test_greedy_gewinne_fallen_und_summe_stimmt():
     assert sum(gains) == int(w[dist <= 500].sum())
 
 
+def test_greedy_kandidaten_ohne_bedarf():
+    """Kandidaten ohne Nachfrage im Radius (auch am Ende der Liste) dürfen die Auswahl nicht stören."""
+    demand = np.array([[0, 0], [10, 0]], float)
+    w = np.array([3, 4])
+    for cand in (np.array([[0, 0], [5000, 5000]], float), np.array([[5000, 5000], [0, 0]], float),
+                 np.array([[9000, 0], [0, 0], [5000, 5000]], float)):
+        picks = analyse.greedy_sites(cand, demand, w, 500, 3)
+        assert len(picks) == 1 and picks[0]["gain"] == 7
+        assert np.allclose(cand[picks[0]["cand"]], [0, 0])
+    assert analyse.greedy_sites(np.array([[5000, 5000]], float), demand, w, 500, 2) == []
+
+
 def test_greedy_erster_ist_optimal():
     demand = np.array([[0, 0], [10, 0], [2000, 0]], float)
     w = np.array([5, 5, 7])
