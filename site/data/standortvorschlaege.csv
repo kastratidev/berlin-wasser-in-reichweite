@@ -1,0 +1,26 @@
+rang,lat,lon,x,y,planungsraum,plr_id,bezirk,neu_erreicht,neu_ab65,neu_unter6,kumuliert,umkreis_empfindlich,abstand_heute_m,flaechentyp
+1,52.471012,13.323574,386128,5814749,Odenwaldstraße,07300516,Tempelhof-Schöneberg,3778,3145,633,3778,3986,801,"Geschlossene und halboffene Blockbebauung, Schmuck- und Gartenhof (1870er - 1918), 4-geschossig"
+2,52.497886,13.345254,387669,5817704,Wittenbergplatz,07100101,Tempelhof-Schöneberg,3539,3000,539,7317,3841,948,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+3,52.509788,13.315482,385679,5819074,Savignyplatz,04300624,Charlottenburg-Wilmersdorf,2902,2421,481,10219,3848,653,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+4,52.495529,13.294554,384222,5817522,Hochmeisterplatz,04500938,Charlottenburg-Wilmersdorf,2887,2431,456,13106,2887,1046,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+5,52.489316,13.334926,386946,5816767,Prager Platz,04501152,Charlottenburg-Wilmersdorf,2593,2207,386,15699,4087,481,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+6,52.463866,13.337249,387039,5813933,Feuerbachstraße,06100209,Steglitz-Zehlendorf,2267,1854,413,17966,3038,830,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+7,52.493203,13.355898,388380,5817167,Barbarossaplatz,07100204,Tempelhof-Schöneberg,2230,1730,500,20196,2844,868,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+8,52.525823,13.407753,391980,5820716,Alexanderplatzviertel,01100310,Mitte,2145,1515,630,22341,2145,1026,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+9,52.478286,13.332248,386736,5815544,Babelsberger Straße,04501153,Charlottenburg-Wilmersdorf,1959,1397,562,24300,2758,725,"Mischgebiet ohne Wohngebietscharakter, dichte Bebauung"
+10,52.533525,13.404063,391749,5821578,Arkonaplatz,01100416,Mitte,1883,1091,792,26183,2077,928,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+11,52.553229,13.345461,387825,5823859,Kameruner Straße,01400938,Mitte,1861,1394,467,28044,2283,901,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+12,52.509505,13.466424,395922,5818815,Wismarplatz,02500831,Friedrichshain-Kreuzberg,1861,931,930,29905,2387,780,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+13,52.501572,13.359614,388653,5818092,Lützowstraße,01100103,Mitte,1734,1350,384,31639,1734,938,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+14,52.478418,13.346567,387709,5815537,Volkspark (Rudolph-Wilde-Park),07200308,Tempelhof-Schöneberg,1669,1240,429,33308,2202,784,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+15,52.525302,13.450402,394872,5820595,Hausburgviertel,02500726,Friedrichshain-Kreuzberg,1571,958,613,34879,1611,679,"Dichte Blockbebauung, geschlossener Hinterhof (1870er - 1918), 5 - 6-geschossig"
+16,52.457707,13.382691,390111,5813178,Friedrich-Karl-Straße,07400825,Tempelhof-Schöneberg,1532,1128,404,36411,1913,622,"Geschlossene und halboffene Blockbebauung, Schmuck- und Gartenhof (1870er - 1918), 4-geschossig"
+17,52.527797,13.393341,391008,5820957,Oranienburger Straße,01100309,Mitte,1467,977,490,37878,1467,904,"Entkernte Blockrandbebauung, Lückenschluss nach 1945"
+18,52.529369,13.327645,386555,5821233,Beusselkiez,01200518,Mitte,1452,981,471,39330,2569,542,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+19,52.490679,13.384531,390318,5816842,Viktoriapark,02200209,Friedrichshain-Kreuzberg,1440,1102,338,40770,2261,766,"Geschlossene Blockbebauung, Hinterhof (1870er - 1918), 5-geschossig"
+20,52.465541,13.322481,386040,5814142,Markelstraße,06100103,Steglitz-Zehlendorf,1276,1027,249,42046,3208,492,"Geschlossene und halboffene Blockbebauung, Schmuck- und Gartenhof (1870er - 1918), 4-geschossig"
+21,52.518924,13.310187,385344,5820099,Alt-Lietzow,04300619,Charlottenburg-Wilmersdorf,1261,1042,219,43307,1512,854,Sonstiges und heterogenes Gemeinbedarfs- und Sondergebiet
+22,52.500468,13.443829,394367,5817842,Wrangelkiez,02300419,Friedrichshain-Kreuzberg,1258,927,331,44565,1405,835,"Gewerbe- und Industriegebiet, großflächiger Einzelhandel, geringe Bebauung"
+23,52.572836,13.413652,392495,5825936,Wolfshagener Straße,03400724,Pankow,1255,775,480,45820,1267,631,"Dichte Blockbebauung, geschlossener Hinterhof (1870er - 1918), 5 - 6-geschossig"
+24,52.503568,13.341257,387413,5818342,Wittenbergplatz,07100101,Tempelhof-Schöneberg,1158,989,169,46978,1856,740,Kerngebiet
+25,52.511619,13.420241,392793,5819117,Heine-Viertel Ost,01100313,Mitte,1148,873,275,48126,1216,774,Ver- und Entsorgung

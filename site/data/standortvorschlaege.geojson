@@ -1,0 +1,455 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.323574,
+     52.471012
+    ]
+   },
+   "properties": {
+    "rang": 1,
+    "planungsraum": "Odenwaldstraße",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 3778,
+    "neu_ab65": 3145,
+    "neu_unter6": 633
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.345254,
+     52.497886
+    ]
+   },
+   "properties": {
+    "rang": 2,
+    "planungsraum": "Wittenbergplatz",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 3539,
+    "neu_ab65": 3000,
+    "neu_unter6": 539
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.315482,
+     52.509788
+    ]
+   },
+   "properties": {
+    "rang": 3,
+    "planungsraum": "Savignyplatz",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "neu_erreicht": 2902,
+    "neu_ab65": 2421,
+    "neu_unter6": 481
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.294554,
+     52.495529
+    ]
+   },
+   "properties": {
+    "rang": 4,
+    "planungsraum": "Hochmeisterplatz",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "neu_erreicht": 2887,
+    "neu_ab65": 2431,
+    "neu_unter6": 456
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.334926,
+     52.489316
+    ]
+   },
+   "properties": {
+    "rang": 5,
+    "planungsraum": "Prager Platz",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "neu_erreicht": 2593,
+    "neu_ab65": 2207,
+    "neu_unter6": 386
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.337249,
+     52.463866
+    ]
+   },
+   "properties": {
+    "rang": 6,
+    "planungsraum": "Feuerbachstraße",
+    "bezirk": "Steglitz-Zehlendorf",
+    "neu_erreicht": 2267,
+    "neu_ab65": 1854,
+    "neu_unter6": 413
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.355898,
+     52.493203
+    ]
+   },
+   "properties": {
+    "rang": 7,
+    "planungsraum": "Barbarossaplatz",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 2230,
+    "neu_ab65": 1730,
+    "neu_unter6": 500
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.407753,
+     52.525823
+    ]
+   },
+   "properties": {
+    "rang": 8,
+    "planungsraum": "Alexanderplatzviertel",
+    "bezirk": "Mitte",
+    "neu_erreicht": 2145,
+    "neu_ab65": 1515,
+    "neu_unter6": 630
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.332248,
+     52.478286
+    ]
+   },
+   "properties": {
+    "rang": 9,
+    "planungsraum": "Babelsberger Straße",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "neu_erreicht": 1959,
+    "neu_ab65": 1397,
+    "neu_unter6": 562
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.404063,
+     52.533525
+    ]
+   },
+   "properties": {
+    "rang": 10,
+    "planungsraum": "Arkonaplatz",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1883,
+    "neu_ab65": 1091,
+    "neu_unter6": 792
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.345461,
+     52.553229
+    ]
+   },
+   "properties": {
+    "rang": 11,
+    "planungsraum": "Kameruner Straße",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1861,
+    "neu_ab65": 1394,
+    "neu_unter6": 467
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.466424,
+     52.509505
+    ]
+   },
+   "properties": {
+    "rang": 12,
+    "planungsraum": "Wismarplatz",
+    "bezirk": "Friedrichshain-Kreuzberg",
+    "neu_erreicht": 1861,
+    "neu_ab65": 931,
+    "neu_unter6": 930
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.359614,
+     52.501572
+    ]
+   },
+   "properties": {
+    "rang": 13,
+    "planungsraum": "Lützowstraße",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1734,
+    "neu_ab65": 1350,
+    "neu_unter6": 384
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.346567,
+     52.478418
+    ]
+   },
+   "properties": {
+    "rang": 14,
+    "planungsraum": "Volkspark (Rudolph-Wilde-Park)",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 1669,
+    "neu_ab65": 1240,
+    "neu_unter6": 429
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.450402,
+     52.525302
+    ]
+   },
+   "properties": {
+    "rang": 15,
+    "planungsraum": "Hausburgviertel",
+    "bezirk": "Friedrichshain-Kreuzberg",
+    "neu_erreicht": 1571,
+    "neu_ab65": 958,
+    "neu_unter6": 613
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.382691,
+     52.457707
+    ]
+   },
+   "properties": {
+    "rang": 16,
+    "planungsraum": "Friedrich-Karl-Straße",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 1532,
+    "neu_ab65": 1128,
+    "neu_unter6": 404
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.393341,
+     52.527797
+    ]
+   },
+   "properties": {
+    "rang": 17,
+    "planungsraum": "Oranienburger Straße",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1467,
+    "neu_ab65": 977,
+    "neu_unter6": 490
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.327645,
+     52.529369
+    ]
+   },
+   "properties": {
+    "rang": 18,
+    "planungsraum": "Beusselkiez",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1452,
+    "neu_ab65": 981,
+    "neu_unter6": 471
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.384531,
+     52.490679
+    ]
+   },
+   "properties": {
+    "rang": 19,
+    "planungsraum": "Viktoriapark",
+    "bezirk": "Friedrichshain-Kreuzberg",
+    "neu_erreicht": 1440,
+    "neu_ab65": 1102,
+    "neu_unter6": 338
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.322481,
+     52.465541
+    ]
+   },
+   "properties": {
+    "rang": 20,
+    "planungsraum": "Markelstraße",
+    "bezirk": "Steglitz-Zehlendorf",
+    "neu_erreicht": 1276,
+    "neu_ab65": 1027,
+    "neu_unter6": 249
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.310187,
+     52.518924
+    ]
+   },
+   "properties": {
+    "rang": 21,
+    "planungsraum": "Alt-Lietzow",
+    "bezirk": "Charlottenburg-Wilmersdorf",
+    "neu_erreicht": 1261,
+    "neu_ab65": 1042,
+    "neu_unter6": 219
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.443829,
+     52.500468
+    ]
+   },
+   "properties": {
+    "rang": 22,
+    "planungsraum": "Wrangelkiez",
+    "bezirk": "Friedrichshain-Kreuzberg",
+    "neu_erreicht": 1258,
+    "neu_ab65": 927,
+    "neu_unter6": 331
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.413652,
+     52.572836
+    ]
+   },
+   "properties": {
+    "rang": 23,
+    "planungsraum": "Wolfshagener Straße",
+    "bezirk": "Pankow",
+    "neu_erreicht": 1255,
+    "neu_ab65": 775,
+    "neu_unter6": 480
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.341257,
+     52.503568
+    ]
+   },
+   "properties": {
+    "rang": 24,
+    "planungsraum": "Wittenbergplatz",
+    "bezirk": "Tempelhof-Schöneberg",
+    "neu_erreicht": 1158,
+    "neu_ab65": 989,
+    "neu_unter6": 169
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.420241,
+     52.511619
+    ]
+   },
+   "properties": {
+    "rang": 25,
+    "planungsraum": "Heine-Viertel Ost",
+    "bezirk": "Mitte",
+    "neu_erreicht": 1148,
+    "neu_ab65": 873,
+    "neu_unter6": 275
+   }
+  }
+ ]
+}

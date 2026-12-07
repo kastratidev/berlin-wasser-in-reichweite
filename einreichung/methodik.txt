@@ -1,0 +1,11 @@
+1. Daten: Abruf von fünf Datensätzen über die offenen WFS-Dienste von gdi.berlin.de (GeoJSON, EPSG:25833), Abrufzeit und SHA-256 je Datei werden protokolliert.
+2. Für jeden bewohnten Block der Einwohnerdichte 2025 (15.092 Blöcke, 3.913.505 Einwohner, mit Altersgruppen) wird ein Punkt innerhalb des Blocks gebildet (shapely representative_point).
+3. Verknüpfung über den Blockschlüssel mit der bioklimatischen Gesamtbewertung (Tag und Nacht) der Planungshinweiskarte Stadtklima 2022. Bewertet sind Blöcke mit 98 % der Einwohner; „ungünstig“ und „sehr ungünstig“ gelten als hitzebelastet.
+4. Luftlinie (KD-Baum, scipy) zum nächsten Trinkbrunnen in Betrieb (234 von 242) und zum nächsten Kühlen Raum. Grenzen: 500 m (größter Einzugsbereich wohnungsnaher Grünanlagen im Umweltatlas) und 1.000 m; Vergleichsrechnung mit 300 und 1.000 m.
+5. Hitzeempfindlich: Menschen ab 65 und Kinder unter 6. Summen je Planungsraum (LOR 2021) und Bezirk.
+6. Suchräume: gieriges Maximum-Coverage-Verfahren über alle hitzebelasteten Wohnblöcke, 25 Runden, Radius 500 m.
+7. Öffnungstage der Kühlen Räume werden per Mustererkennung aus dem Freitext gelesen (Mo bis So, Bereiche wie Mo-Fr).
+8. Darstellung: statische Webseite (HTML, CSS, JavaScript ohne externe Bibliotheken, ohne Tracking), SVG-Karte, Tabellen als Alternative zu allen Grafiken, Tastaturbedienung, helles und dunkles Farbschema mit geprüften Kontrasten.
+Werkzeuge: Python 3.11 mit numpy, scipy, shapely; pytest für Tests der Auswertung; Playwright für automatische Darstellungstests (Desktop, Mobil, Dunkelmodus).
+Generative KI: Claude (Anthropic) für Recherche der Datensätze, Programmcode, Textentwürfe, Testfälle und Prüfungen; alle Zahlen entstehen im offenen Skript, die Verantwortung für Inhalt und Richtigkeit liegt beim Autor.
+Grenzen: Luftlinie statt Fußweg, ein Punkt je Block, Hitzebewertung von 2022, Kühle Räume nur so vollständig wie die Meldungen.

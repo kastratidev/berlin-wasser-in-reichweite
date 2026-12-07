@@ -1,0 +1,5 @@
+data/raw/
+data/out/
+tests/_shots/
+__pycache__/
+.pytest_cache/

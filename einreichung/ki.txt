@@ -1,0 +1,1 @@
+Claude (Anthropic): Recherche der passenden Datensätze, Programmcode für Auswertung und Webseite, Textentwürfe, Testfälle und Prüfungen. Alle Zahlen entstehen im offenen Auswertungsskript und lassen sich mit dem Quellcode nachrechnen.

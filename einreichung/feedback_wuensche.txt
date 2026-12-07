@@ -1,0 +1,1 @@
+Öffnungszeiten im maschinenlesbaren Format (z. B. OpenStreetMap opening_hours) und Saison als eigene Felder (von, bis); Status mit Datum und Änderungsdatum je Objekt; Feldnamen wie in der Datenformatbeschreibung; Stichtag in jeder Datenformatbeschreibung; direkte GeoJSON- oder CSV-Downloads neben WFS; Skript-Zugriff auf WFS und Katalog-API ohne Browser-Prüfung.

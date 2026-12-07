@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasser in Reichweite? Hitze, Alter und Trinkbrunnen in Berlin</title>
+<meta name="description" content="Offene Daten aus Berlin zeigen, wo ältere Menschen und kleine Kinder in hitzebelasteten Wohnblöcken keinen Trinkbrunnen und keinen Kühlen Raum in der Nähe haben, und wo neue Brunnen am meisten bewirken.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <div class="wrap">
+    <p class="dachzeile">Datenstory mit offenen Daten des Landes Berlin</p>
+    <h1>Wasser in Reichweite?</h1>
+    <p class="unterzeile">Hitze, Alter und Trinkbrunnen in Berlins Wohnblöcken: wer an heißen Tagen weit laufen muss, und wo der nächste Brunnen am meisten bewirkt.</p>
+    <p class="stand" id="stand">Daten werden geladen.</p>
+  </div>
+</header>
+
+<main id="inhalt" class="wrap">
+  <noscript><p class="hinweis">Diese Seite braucht JavaScript für Karte und Diagramme. Alle Zahlen gibt es auch als CSV im Abschnitt „Daten und Methode“.</p></noscript>
+
+  <section aria-labelledby="h-kern" class="abschnitt">
+    <h2 id="h-kern" class="sr-only">Die wichtigste Zahl</h2>
+    <div class="held">
+      <p class="held-wert" id="held-wert">…</p>
+      <p class="held-text" id="held-text"></p>
+    </div>
+    <div class="kacheln" id="kacheln"></div>
+    <p class="lesehilfe" id="einordnung"></p>
+  </section>
+
+  <section aria-labelledby="h-karte" class="abschnitt">
+    <h2 id="h-karte">Wo die Lücken liegen</h2>
+    <p id="karte-intro"></p>
+    <div class="steuerung" role="group" aria-label="Kartenebenen und Kiezauswahl">
+      <label class="auswahl">Planungsraum wählen
+        <select id="plr-wahl"><option value="">Bitte wählen</option></select>
+      </label>
+      <label class="schalter"><input type="checkbox" id="ebene-brunnen" checked> <span class="sym sym-brunnen" aria-hidden="true"></span> Trinkbrunnen</label>
+      <label class="schalter"><input type="checkbox" id="ebene-kuehl"> <span class="sym sym-kuehl" aria-hidden="true"></span> Kühle Räume</label>
+      <label class="schalter"><input type="checkbox" id="ebene-vorschlag" checked> <span class="sym sym-vorschlag" aria-hidden="true"></span> Suchräume neue Brunnen</label>
+      <button type="button" class="knopf" id="zoom" disabled>Auf Bezirk zoomen</button>
+    </div>
+    <div class="karte-raster">
+      <figure class="karte-box">
+        <div id="karte" class="karte"></div>
+        <figcaption>
+          <div class="legende" id="legende" aria-label="Legende"></div>
+          <p class="quelle">Fläche: Menschen ab 65 in hitzebelasteten Blöcken ohne Trinkbrunnen in 500 m Luftlinie, je Planungsraum (LOR 2021). Punkte: Trinkbrunnen der Berliner Wasserbetriebe, Kühle Räume, Suchräume aus diesem Projekt.</p>
+        </figcaption>
+      </figure>
+      <aside class="details" id="details" aria-live="polite" aria-labelledby="details-titel">
+        <h3 id="details-titel">Ihr Kiez</h3>
+        <p>Wählen Sie oben einen Planungsraum oder tippen Sie auf die Karte. Hier erscheinen dann die Zahlen für diesen Ort.</p>
+      </aside>
+    </div>
+    <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  </section>
+
+  <section aria-labelledby="h-bezirke" class="abschnitt">
+    <h2 id="h-bezirke">Bezirke im Vergleich</h2>
+    <p id="bezirke-intro"></p>
+    <figure>
+      <div id="bezirke-chart" class="chart"></div>
+      <figcaption class="quelle">Anteil der Menschen ab 65 in hitzebelasteten Blöcken, die einen Trinkbrunnen in Betrieb in höchstens 500 m Luftlinie haben. Sortiert vom niedrigsten Anteil.</figcaption>
+    </figure>
+    <details class="tabelle">
+      <summary>Als Tabelle anzeigen</summary>
+      <div class="scroll" id="bezirke-tabelle"></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-vorschlag" class="abschnitt">
+    <h2 id="h-vorschlag">Wo der nächste Brunnen am meisten bewirkt</h2>
+    <p id="vorschlag-intro"></p>
+    <figure>
+      <div id="kurve" class="chart"></div>
+      <figcaption class="quelle">Hitzeempfindliche Menschen (ab 65 und unter 6 Jahren) in hitzebelasteten Blöcken, die durch die gewählten Standorte neu einen Brunnen in 500 m hätten. Gieriges Auswahlverfahren, Schritt für Schritt.</figcaption>
+    </figure>
+    <div class="scroll" id="vorschlag-tabelle"></div>
+    <p class="lesehilfe">Die Punkte sind <strong>Suchräume</strong>, keine fertigen Bauorte: Ob dort ein Wasseranschluss, ein Gehweg und Platz vorhanden sind, muss vor Ort geprüft werden. Die Rangfolge zeigt nur, wo ein Brunnen nach den offenen Daten die meisten hitzeempfindlichen Menschen neu erreichen würde.</p>
+  </section>
+
+  <section aria-labelledby="h-kuehl" class="abschnitt">
+    <h2 id="h-kuehl">Kühle Räume: nah, aber nicht immer offen</h2>
+    <div id="kuehl-text"></div>
+  </section>
+
+  <section aria-labelledby="h-methode" class="abschnitt methode">
+    <h2 id="h-methode">Daten und Methode</h2>
+    <div id="methode"></div>
+    <h3>Grenzen der Auswertung</h3>
+    <ul id="grenzen"></ul>
+    <h3>Empfindlichkeit gegenüber der Entfernungsgrenze</h3>
+    <div class="scroll" id="sensitivitaet"></div>
+    <h3>Datensätze und Lizenzen</h3>
+    <ul id="quellen"></ul>
+    <h3>Zum Weiterverwenden</h3>
+    <ul class="downloads">
+      <li><a href="data/planungsraeume.csv" download>planungsraeume.csv</a>: Kennzahlen für alle 542 Planungsräume</li>
+      <li><a href="data/bezirke.csv" download>bezirke.csv</a>: Kennzahlen je Bezirk</li>
+      <li><a href="data/standortvorschlaege.csv" download>standortvorschlaege.csv</a> und <a href="data/standortvorschlaege.geojson" download>standortvorschlaege.geojson</a>: die Suchräume für neue Brunnen (WGS84)</li>
+      <li><a href="https://github.com/kastratidev/berlin-wasser-in-reichweite">Quellcode auf GitHub</a>: Abruf, Auswertung, Tests und Anleitung zum Nachrechnen (MIT-Lizenz)</li>
+    </ul>
+    <h3>Einsatz von KI</h3>
+    <p>Bei diesem Beitrag wurde generative KI eingesetzt: Claude (Anthropic) für Recherche der Datensätze, Programmcode der Auswertung und dieser Webseite, Textentwürfe und Prüfungen. Alle Zahlen stammen aus dem offenen Auswertungsskript und lassen sich mit dem Quellcode nachrechnen. Verantwortlich für Inhalt und Richtigkeit ist der Autor.</p>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <p>Ein Beitrag von Florent Kastrati zum Open-Data-Ideenwettbewerb Berlin 2026/27. Texte, Grafiken und abgeleitete Daten: <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Programmcode: <a href="https://github.com/kastratidev/berlin-wasser-in-reichweite">Quellcode auf GitHub</a>, MIT-Lizenz. Datengrundlage siehe „Datensätze und Lizenzen“.</p>
+  </div>
+</footer>
+
+<script src="data/daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

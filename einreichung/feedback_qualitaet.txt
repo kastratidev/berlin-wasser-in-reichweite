@@ -1,0 +1,5 @@
+Trinkwasserbrunnen: Betriebszeit steht nur als Freitext im Feld „informationen“; „außer Betrieb“ ohne Datum oder voraussichtliches Ende; kein Änderungsdatum je Brunnen; Feldname „einschraenkungen“ weicht von der Datenformatbeschreibung („einschränkungen“) ab.
+Kühle Räume: Öffnungszeiten als Freitext mit wechselnden Schreibweisen und Zusätzen (Saison, Schließdatum, Hinweise im selben Feld); bei 4 Räumen sind die Tage nicht maschinell lesbar. Sehr ungleiche Zahl je Bezirk (z. B. 1 in Charlottenburg-Wilmersdorf, 22 in Reinickendorf); unklar, ob vollständig.
+Einwohnerdichte 2025: Feld „alter75_u80“, in der Datenformatbeschreibung „alter_75_u80“; der Stichtag fehlt in der Datenformatbeschreibung.
+Klimabewertung 2022 (ISU5 2020) und Einwohnerdichte 2025 (ISU5 2024) passen nicht ganz zusammen: 61.048 Einwohner wohnen in Blöcken ohne passende Bewertung.
+Zugang: Der WFS-Server gdi.berlin.de weist Anfragen mit dem Standard-User-Agent von Python (urllib) mit „Request Rejected“ ab; die CKAN-API von daten.berlin.de ist hinter einer JavaScript-Prüfung und für Skripte nicht abrufbar.

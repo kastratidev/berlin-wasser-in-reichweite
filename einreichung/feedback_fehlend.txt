@@ -1,0 +1,1 @@
+Ein routingfähiges Fußwegenetz (für echte Gehwege statt Luftlinie); geplante und beantragte Trinkbrunnen-Standorte; Nutzung je Brunnen (z. B. Wasserabgabe pro Saison); bei Kühlen Räumen Kapazität, Kühlung (klimatisiert ja/nein), Trinkwasser und Toilette als eigene Felder; eine aktuellere Hitzebewertung auf Blockebene.
